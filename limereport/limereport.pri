@@ -216,3 +216,26 @@ FORMS += \
 RESOURCES += \
     $$REPORT_PATH/report.qrc \
     $$REPORT_PATH/items/items.qrc
+
+system("git --version") {
+    LR_VERSION = $$system("git --git-dir=$$PWD/../.git --work-tree=$$PWD/.. describe --tags --dirty")
+} else {
+    LR_VERSION = "0.0.0-unknown"
+}
+
+VERSION_TEMPLATE = $$PWD/version.h.in
+VERSION_OUTPUT = $$OUT_PWD/version.h
+
+defineReplace(generateHeader){
+    VERSION_TEMPLATE = $$1
+    OUTPUT_FILE = $$2
+    LINES = $$cat($$VERSION_TEMPLATE, lines)
+    LINES = $$replace(LINES, @GIT_VERSION@, $$LR_VERSION)
+    write_file($$OUTPUT_FILE, LINES)
+}
+
+generateversion.depends = FORCE
+generateversion.commands = $$generateHeader($$VERSION_TEMPLATE, $$VERSION_OUTPUT)
+generateversion.CONFIG = no_link target_predeps
+
+QMAKE_EXTRA_COMPILERS += generateversion

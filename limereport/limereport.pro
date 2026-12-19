@@ -1,3 +1,5 @@
+DEFINES += DEFAULT_ITEM_PADDING=0
+
 CONFIG(debug, debug|release) {
     TARGET = limereportd
 } else {
@@ -33,6 +35,12 @@ CONFIG(staticlib) {
     DEFINES += QZINT_STATIC_BUILD
     message(STATIC_BUILD)
     DEFINES -= LIMEREPORT_EXPORTS
+}
+
+contains(CONFIG, x86_64) {
+    message(Цель: 64 бита)
+} else {
+    message(Цель: 32 бита)
 }
 
 INCLUDE_FILES += \
