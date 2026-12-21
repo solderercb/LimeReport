@@ -34,6 +34,7 @@
 #include "lrreportengine_p.h"
 #include "lrsqleditdialog.h"
 #include "lrvariabledialog.h"
+#include "threadconnections.h"
 
 #include <QDebug>
 #include <QDockWidget>
@@ -421,14 +422,7 @@ void DataBrowser::initConnections()
     QList<QTreeWidgetItem*> items;
 
 //    QStringList connections;
-    QStringList connections = QSqlDatabase::connectionNames();
-    if (connections.filter(QRegExp("main_td.+")).count())
-        connections << "connMain";      // для моего проекта в отчете достаточно одного соединения
-    foreach (QString connectionName, m_report->dataManager()->connectionNames()) {
-        if (!connections.contains(connectionName, Qt::CaseInsensitive)) {
-            connections.append(connectionName);
-        }
-    }
+    QStringList connections = TdConn::connections();
     std::sort(connections.begin(), connections.end());
     foreach (QString connectionName, connections) {
         QTreeWidgetItem* item = new QTreeWidgetItem(

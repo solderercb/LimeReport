@@ -2920,6 +2920,18 @@ Esta vista previa ya no es válida.</translation>
         <source>%1 file name</source>
         <translation>Nombre de archivo %1</translation>
     </message>
+    <message>
+        <source>Start render</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation type="unfinished">Cancelar</translation>
+    </message>
+    <message>
+        <source> page rendered</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LimeReport::ReportFooter</name>

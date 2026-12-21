@@ -2804,6 +2804,18 @@ This preview is no longer valid.</source>
         <source>%1 file name</source>
         <translation>文件名 %1</translation>
     </message>
+    <message>
+        <source>Start render</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation type="unfinished">取消</translation>
+    </message>
+    <message>
+        <source> page rendered</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LimeReport::ReportFooter</name>

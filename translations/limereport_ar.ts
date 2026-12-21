@@ -2790,6 +2790,18 @@ This preview is no longer valid.</source>
         <source>%1 file name</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Start render</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation type="unfinished">إلغاء الأمر</translation>
+    </message>
+    <message>
+        <source> page rendered</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LimeReport::ReportFooter</name>

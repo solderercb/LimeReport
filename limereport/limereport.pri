@@ -83,7 +83,8 @@ SOURCES += \
     $$REPORT_PATH/lrpreparedpages.cpp \
     $$REPORT_PATH/items/lrpageeditor.cpp \
     $$REPORT_PATH/items/lrborderframeeditor.cpp \
-    $$REPORT_PATH/items/lrbordereditor.cpp
+    $$REPORT_PATH/items/lrbordereditor.cpp \
+    $$REPORT_PATH/threadconnections.cpp
 
 CONFIG(staticlib) {
     SOURCES += $$REPORT_PATH/lrfactoryinitializer.cpp
@@ -185,7 +186,8 @@ HEADERS += \
     $$REPORT_PATH/lrpreparedpagesintf.h \
     $$REPORT_PATH/items/lrpageeditor.h \
     $$REPORT_PATH/items/lrborderframeeditor.h \
-    $$REPORT_PATH/items/lrbordereditor.h
+    $$REPORT_PATH/items/lrbordereditor.h \
+    $$REPORT_PATH/threadconnections.h
 
 CONFIG(staticlib) {
     HEADERS += $$REPORT_PATH/lrfactoryinitializer.h

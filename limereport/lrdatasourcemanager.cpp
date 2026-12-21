@@ -30,6 +30,7 @@
 #include "lrdatasourcemanager.h"
 
 #include "lrdatadesignintf.h"
+#include "threadconnections.h"
 
 #include <QSqlQuery>
 #include <QStringList>
@@ -201,7 +202,13 @@ void DataSourceModel::updateModel()
     DataNode* ds = m_rootNode->addChild(tr("Datasources"), DataNode::DataSources,
                                         QIcon(":/report/images/databases"));
 
-    foreach (QString name, m_dataManager->connectionNames()) {
+    QStringList names = m_dataManager->connectionNames();
+
+    if (!names.contains(TdConn::alias,
+                        Qt::CaseInsensitive)) {
+        names.append(TdConn::connections());
+    }
+    foreach (QString name, names) {
         DataNode* connection
             = ds->addChild(name, DataNode::Connection, QIcon(":/report/images/database"));
         connections.insert(name, connection);
@@ -387,7 +394,7 @@ QSharedPointer<QAbstractItemModel> DataSourceManager::previewSQL(const QString& 
                                                                  const QString& sqlText,
                                                                  QString masterDatasource)
 {
-    QSqlDatabase db = QSqlDatabase::database(connectionName);
+    QSqlDatabase db = TdConn::database(connectionName);
 
     if (db.isValid() && db.isOpen()) {
 
@@ -1159,6 +1166,9 @@ bool DataSourceManager::isConnection(const QString& connectionName)
 
 bool DataSourceManager::isConnectionConnected(const QString& connectionName)
 {
+    if (connectionName == TdConn::alias)
+            return TdConn::database(connectionName).isValid();
+
     if (isConnection(connectionName) && QSqlDatabase::contains(connectionName)) {
         QSqlDatabase db = QSqlDatabase::database(connectionName);
         return db.isValid() && QSqlDatabase::database(connectionName).isOpen();

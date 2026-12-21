@@ -30,6 +30,7 @@
 #include "lrdatadesignintf.h"
 
 #include "lrdatasourcemanager.h"
+#include "threadconnections.h"
 
 #include <QSqlError>
 #include <QSqlQueryModel>
@@ -72,7 +73,7 @@ bool QueryHolder::runQuery(IDataSource::DatasourceMode mode)
 {
     m_mode = mode;
 
-    QSqlDatabase db = QSqlDatabase::database(m_connectionName);
+    QSqlDatabase db = TdConn::database(m_connectionName);
     QSqlQuery query(db);
 
     if (!db.isValid()) {
@@ -119,7 +120,7 @@ void QueryHolder::setConnectionName(QString connectionName) { m_connectionName =
 
 void QueryHolder::invalidate(IDataSource::DatasourceMode mode, bool dbWillBeClosed)
 {
-    QSqlDatabase db = QSqlDatabase::database(m_connectionName);
+    QSqlDatabase db = TdConn::database(m_connectionName);
     if (!db.isValid() || dbWillBeClosed) {
         setLastError(QObject::tr("Invalid connection! %1").arg(m_connectionName));
         m_dataSource.clear();

@@ -122,7 +122,7 @@
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrchartitemeditor.cpp" line="98"/>
+        <location filename="../limereport/items/lrchartitemeditor.cpp" line="107"/>
         <source>Series name</source>
         <translation>Séries</translation>
     </message>
@@ -154,7 +154,7 @@
     </message>
     <message>
         <location filename="../limereport/items/lrimageitemeditor.cpp" line="36"/>
-        <location filename="../limereport/items/lrimageitemeditor.cpp" line="65"/>
+        <location filename="../limereport/items/lrimageitemeditor.cpp" line="62"/>
         <source>Select image file</source>
         <translation>Sélectionner une image</translation>
     </message>
@@ -187,7 +187,7 @@
         <translation>Obligatoire</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrvariabledialog.cpp" line="116"/>
+        <location filename="../limereport/databrowser/lrvariabledialog.cpp" line="125"/>
         <source>Attention</source>
         <translation>Erreur</translation>
     </message>
@@ -386,43 +386,43 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::AlignmentPropItem</name>
     <message>
-        <location filename="../limereport/items/lralignpropitem.cpp" line="68"/>
+        <location filename="../limereport/items/lralignpropitem.cpp" line="75"/>
         <source>Left</source>
         <translation>Gauche</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lralignpropitem.cpp" line="69"/>
+        <location filename="../limereport/items/lralignpropitem.cpp" line="76"/>
         <source>Right</source>
         <translation>Droite</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lralignpropitem.cpp" line="70"/>
-        <location filename="../limereport/items/lralignpropitem.cpp" line="74"/>
+        <location filename="../limereport/items/lralignpropitem.cpp" line="77"/>
+        <location filename="../limereport/items/lralignpropitem.cpp" line="81"/>
         <source>Center</source>
         <translation>Centré</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lralignpropitem.cpp" line="71"/>
+        <location filename="../limereport/items/lralignpropitem.cpp" line="78"/>
         <source>Justify</source>
         <translation>Justifié</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lralignpropitem.cpp" line="73"/>
+        <location filename="../limereport/items/lralignpropitem.cpp" line="80"/>
         <source>Top</source>
         <translation>Haut</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lralignpropitem.cpp" line="75"/>
+        <location filename="../limereport/items/lralignpropitem.cpp" line="82"/>
         <source>Botom</source>
         <translation>Bas</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lralignpropitem.cpp" line="77"/>
+        <location filename="../limereport/items/lralignpropitem.cpp" line="84"/>
         <source>horizontal</source>
         <translation>Horizontal</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lralignpropitem.cpp" line="78"/>
+        <location filename="../limereport/items/lralignpropitem.cpp" line="86"/>
         <source>vertical</source>
         <translation>Vertical</translation>
     </message>
@@ -430,123 +430,123 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::BandDesignIntf</name>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="295"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="314"/>
         <source>DataBand</source>
         <translation>bande de données</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="296"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="315"/>
         <source>DataHeaderBand</source>
         <translation>En-tête de données</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="297"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="316"/>
         <source>DataFooterBand</source>
         <translation>Pied de données</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="298"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="317"/>
         <source>ReportHeader</source>
         <translation>En-tête de rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="299"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="318"/>
         <source>ReportFooter</source>
         <translation>Pied de rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="300"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="319"/>
         <source>PageHeader</source>
         <translation>En-tête de page</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="301"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="320"/>
         <source>PageFooter</source>
         <translation>Pied de page</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="302"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="321"/>
         <source>SubDetailBand</source>
         <translation>Sous-détails</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="303"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="322"/>
         <source>SubDetailHeaderBand</source>
         <translation>En-tête de sous-détails</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="304"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="323"/>
         <source>SubDetailFooterBand</source>
         <translation>Pied de sous-détails</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="305"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="324"/>
         <source>GroupBandHeader</source>
         <translation>Groupe d&apos;en-tête</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="306"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="325"/>
         <source>GroupBandFooter</source>
         <translation>Groupe de pieds</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="307"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="326"/>
         <source>TearOffBand</source>
         <translation>Bande détachable</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="318"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="335"/>
         <source> connected to </source>
         <translation> Connecté à </translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="579"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="588"/>
         <source>Bring to top</source>
         <translation>Placer au premier-plan</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="580"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="588"/>
         <source>Send to back</source>
         <translation>Placer en arrière-plan</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="581"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="588"/>
         <source>Cut</source>
         <translation>Couper</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="582"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="588"/>
         <source>Copy</source>
         <translation>Copier</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="589"/>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="614"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="595"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="619"/>
         <source>Auto height</source>
         <translation>Hauteur automatique</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="593"/>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="618"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="599"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="623"/>
         <source>Splittable</source>
         <translation>Divisible</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="598"/>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="622"/>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="629"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="604"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="627"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="634"/>
         <source>Keep top space</source>
         <translation>Conserver l&apos;espace supérieur</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="602"/>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="626"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="608"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="631"/>
         <source>Keep bottom space</source>
         <translation>Conserver l&apos;espace inférieur</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="606"/>
-        <location filename="../limereport/lrbanddesignintf.cpp" line="633"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="612"/>
+        <location filename="../limereport/lrbanddesignintf.cpp" line="638"/>
         <source>Print if empty</source>
         <translation>Imprimer si vide</translation>
     </message>
@@ -554,58 +554,58 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::BaseDesignIntf</name>
     <message>
-        <location filename="../limereport/lrbasedesignintf.cpp" line="1439"/>
-        <location filename="../limereport/lrbasedesignintf.cpp" line="1888"/>
+        <location filename="../limereport/lrbasedesignintf.cpp" line="1345"/>
+        <location filename="../limereport/lrbasedesignintf.cpp" line="1829"/>
         <source>Lock item geometry</source>
         <translation>Verrouiller la géométrie d&apos;un élément</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbasedesignintf.cpp" line="1445"/>
+        <location filename="../limereport/lrbasedesignintf.cpp" line="1351"/>
         <source>Copy</source>
         <translation>Copier</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbasedesignintf.cpp" line="1446"/>
+        <location filename="../limereport/lrbasedesignintf.cpp" line="1352"/>
         <source>Cut</source>
         <translation>Couper</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbasedesignintf.cpp" line="1447"/>
+        <location filename="../limereport/lrbasedesignintf.cpp" line="1353"/>
         <source>Paste</source>
         <translation>Coller</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbasedesignintf.cpp" line="1468"/>
+        <location filename="../limereport/lrbasedesignintf.cpp" line="1375"/>
         <source>Bring to top</source>
         <translation>Placer au premier-plan</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbasedesignintf.cpp" line="1469"/>
+        <location filename="../limereport/lrbasedesignintf.cpp" line="1377"/>
         <source>Send to back</source>
         <translation>Placer en arrière-plan</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbasedesignintf.cpp" line="1472"/>
+        <location filename="../limereport/lrbasedesignintf.cpp" line="1381"/>
         <source>Create Horizontal Layout</source>
         <translation>Créer une disposition horizontale</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbasedesignintf.cpp" line="1476"/>
+        <location filename="../limereport/lrbasedesignintf.cpp" line="1386"/>
         <source>Create Vertical Layout</source>
         <translation>Créer une disposition verticale</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbasedesignintf.cpp" line="1479"/>
+        <location filename="../limereport/lrbasedesignintf.cpp" line="1389"/>
         <source>No borders</source>
         <translation>Aucune bordure</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbasedesignintf.cpp" line="1480"/>
+        <location filename="../limereport/lrbasedesignintf.cpp" line="1391"/>
         <source>All borders</source>
         <translation>Toutes les bordures</translation>
     </message>
     <message>
-        <location filename="../limereport/lrbasedesignintf.cpp" line="1481"/>
+        <location filename="../limereport/lrbasedesignintf.cpp" line="1393"/>
         <source>Edit borders...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -750,7 +750,7 @@ p, li { white-space: pre-wrap; }
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrborderframeeditor.cpp" line="39"/>
+        <location filename="../limereport/items/lrborderframeeditor.cpp" line="43"/>
         <source>Text</source>
         <translation type="unfinished"></translation>
     </message>
@@ -758,8 +758,8 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::ConnectionDesc</name>
     <message>
-        <location filename="../limereport/lrdatadesignintf.cpp" line="402"/>
-        <location filename="../limereport/lrdatadesignintf.cpp" line="407"/>
+        <location filename="../limereport/lrdatadesignintf.cpp" line="429"/>
+        <location filename="../limereport/lrdatadesignintf.cpp" line="435"/>
         <source>defaultConnection</source>
         <translation>Connexion par défaut</translation>
     </message>
@@ -768,7 +768,7 @@ p, li { white-space: pre-wrap; }
     <name>LimeReport::ConnectionDialog</name>
     <message>
         <location filename="../limereport/databrowser/lrconnectiondialog.ui" line="14"/>
-        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="88"/>
+        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="89"/>
         <source>Connection</source>
         <translation>Connexion</translation>
     </message>
@@ -843,33 +843,33 @@ p, li { white-space: pre-wrap; }
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="80"/>
-        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="90"/>
+        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="81"/>
+        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="92"/>
         <source>Error</source>
         <translation>Erreur</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="88"/>
+        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="90"/>
         <source>Connection succsesfully established!</source>
         <translation>Connexion réussie!</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="96"/>
+        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="99"/>
         <source>Connection Name is empty</source>
         <translation>Nom de la connexion vide</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="98"/>
+        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="102"/>
         <source>Connection with name </source>
         <translation>Le nom de la connexion </translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="98"/>
+        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="103"/>
         <source> already exists! </source>
         <translation> existe déjà! </translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="156"/>
+        <location filename="../limereport/databrowser/lrconnectiondialog.cpp" line="163"/>
         <source>defaultConnection</source>
         <translation>Connexion par défaut</translation>
     </message>
@@ -877,43 +877,43 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::DataBand</name>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="72"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="74"/>
         <source>Data</source>
         <translation>Données</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="91"/>
-        <location filename="../limereport/bands/lrdataband.cpp" line="134"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="87"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="127"/>
         <source>Use alternate background color</source>
         <translation>Utiliser les Couleurs de fond alternatives</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="95"/>
-        <location filename="../limereport/bands/lrdataband.cpp" line="122"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="91"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="115"/>
         <source>Keep footer together</source>
         <translation>Joindre avec le pied</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="99"/>
-        <location filename="../limereport/bands/lrdataband.cpp" line="126"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="95"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="119"/>
         <source>Keep subdetail together</source>
         <translation>Joindre avec le sous-détail</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="103"/>
-        <location filename="../limereport/bands/lrdataband.cpp" line="130"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="99"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="123"/>
         <source>Slice last row</source>
         <translation>Couper la dernière ligne</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="107"/>
-        <location filename="../limereport/bands/lrdataband.cpp" line="142"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="103"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="135"/>
         <source>Start from new page</source>
         <translation>Commencer sur une nouvelle page</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="111"/>
-        <location filename="../limereport/bands/lrdataband.cpp" line="138"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="107"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="131"/>
         <source>Start new page</source>
         <translation>Commencer une nouvelle page</translation>
     </message>
@@ -923,7 +923,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../limereport/databrowser/lrdatabrowser.ui" line="14"/>
         <location filename="../limereport/databrowser/lrdatabrowser.ui" line="42"/>
-        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="69"/>
+        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="75"/>
         <source>Datasources</source>
         <translation>Source de données</translation>
     </message>
@@ -1001,9 +1001,9 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="114"/>
-        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="378"/>
-        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="546"/>
-        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="838"/>
+        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="391"/>
+        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="550"/>
+        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="848"/>
         <source>Attention</source>
         <translation></translation>
     </message>
@@ -1013,32 +1013,32 @@ p, li { white-space: pre-wrap; }
         <translation>Voulez-vous vraiment supprimer la connexion %1?</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="195"/>
+        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="200"/>
         <source>Report variables</source>
         <translation>Variables du rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="197"/>
+        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="203"/>
         <source>System variables</source>
         <translation>Variables système</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="199"/>
+        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="206"/>
         <source>External variables</source>
         <translation>Variables externe</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="379"/>
+        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="392"/>
         <source>Do you really want to delete &quot;%1&quot; datasource?</source>
         <translation>Vouz-vous vraiment supprimer la source de donnée &quot;%1&quot;?</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="838"/>
+        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="849"/>
         <source>Do you really want to delete variable &quot;%1&quot;?</source>
         <translation>Vouz-vous vraiment supprimer la variable &quot;%1&quot;?</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="875"/>
+        <location filename="../limereport/databrowser/lrdatabrowser.cpp" line="889"/>
         <source>Error</source>
         <translation>Erreur</translation>
     </message>
@@ -1046,13 +1046,13 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::DataFooterBand</name>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="194"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="187"/>
         <source>DataFooter</source>
         <translation>Pied de données</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="201"/>
-        <location filename="../limereport/bands/lrdataband.cpp" line="209"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="194"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="202"/>
         <source>Print always</source>
         <translation>Toujours imprimé</translation>
     </message>
@@ -1060,25 +1060,25 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::DataHeaderBand</name>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="155"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="148"/>
         <source>DataHeader</source>
         <translation>En-tête de données</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="162"/>
-        <location filename="../limereport/bands/lrdataband.cpp" line="178"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="155"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="171"/>
         <source>Reprint on each page</source>
         <translation>Imprimer dans chaque page</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="166"/>
-        <location filename="../limereport/bands/lrdataband.cpp" line="182"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="159"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="175"/>
         <source>Repeat on each row</source>
         <translation>Répéter dans chaque ligne</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="170"/>
-        <location filename="../limereport/bands/lrdataband.cpp" line="186"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="163"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="179"/>
         <source>Print always</source>
         <translation>Toujours imprimé</translation>
     </message>
@@ -1086,51 +1086,51 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::DataSourceManager</name>
     <message>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="410"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="436"/>
         <source>Connection &quot;%1&quot; is not open</source>
         <translation>La connexion &quot;%1&quot; n&apos;est pas ouverte</translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="446"/>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="465"/>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="510"/>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="549"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="473"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="493"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="541"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="582"/>
         <source>Variable &quot;%1&quot; not found!</source>
         <translation>Variable &quot;%1&quot; introuvable!</translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="504"/>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="543"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="535"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="576"/>
         <source>Unknown parameter &quot;%1&quot; for variable &quot;%2&quot; found!</source>
         <translation>Paramètre inconnu %1 pour la variable %2 !</translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="752"/>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="1148"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="806"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="1222"/>
         <source>Datasource &quot;%1&quot; not found!</source>
         <translation>Source de donnée &quot;%1&quot; introuvable!</translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="849"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="910"/>
         <source>Connection with name &quot;%1&quot; already exists!</source>
         <translation>La connexion avec le nom &quot;%1&quot; existe déjà!</translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="874"/>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="883"/>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="892"/>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="899"/>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="908"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="934"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="945"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="956"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="964"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="974"/>
         <source>Datasource with name &quot;%1&quot; already exists!</source>
         <translation>La source de donnée avec le nom &quot;%1&quot; existe déjà!</translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="939"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="1006"/>
         <source>Database &quot;%1&quot; not found</source>
         <translation>Base de données &quot;%1 introuvable</translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="1120"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="1192"/>
         <source>invalid connection</source>
         <translation>Connexion invalide</translation>
     </message>
@@ -1138,17 +1138,17 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::DataSourceModel</name>
     <message>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="193"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="202"/>
         <source>Datasources</source>
         <translation>Source de données</translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="217"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="241"/>
         <source>Variables</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatasourcemanager.cpp" line="222"/>
+        <location filename="../limereport/lrdatasourcemanager.cpp" line="247"/>
         <source>External variables</source>
         <translation>Variables externe</translation>
     </message>
@@ -1156,17 +1156,17 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::DialogDesignerManager</name>
     <message>
-        <location filename="../limereport/dialogdesigner/lrdialogdesigner.cpp" line="40"/>
+        <location filename="../limereport/dialogdesigner/lrdialogdesigner.cpp" line="38"/>
         <source>Edit Widgets</source>
         <translation>Editeur de Widgets</translation>
     </message>
     <message>
-        <location filename="../limereport/dialogdesigner/lrdialogdesigner.cpp" line="66"/>
+        <location filename="../limereport/dialogdesigner/lrdialogdesigner.cpp" line="65"/>
         <source>Widget Box</source>
         <translation>Widgets</translation>
     </message>
     <message>
-        <location filename="../limereport/dialogdesigner/lrdialogdesigner.cpp" line="74"/>
+        <location filename="../limereport/dialogdesigner/lrdialogdesigner.cpp" line="73"/>
         <source>Object Inspector</source>
         <translation>Inspecteur d&apos;objets</translation>
     </message>
@@ -1176,17 +1176,17 @@ p, li { white-space: pre-wrap; }
         <translation>Editeur de propriété</translation>
     </message>
     <message>
-        <location filename="../limereport/dialogdesigner/lrdialogdesigner.cpp" line="88"/>
+        <location filename="../limereport/dialogdesigner/lrdialogdesigner.cpp" line="89"/>
         <source>Signals &amp;&amp; Slots Editor</source>
         <translation>Editeur de Signaux &amp; Slots</translation>
     </message>
     <message>
-        <location filename="../limereport/dialogdesigner/lrdialogdesigner.cpp" line="95"/>
+        <location filename="../limereport/dialogdesigner/lrdialogdesigner.cpp" line="97"/>
         <source>Resource Editor</source>
         <translation>Editeur de ressource</translation>
     </message>
     <message>
-        <location filename="../limereport/dialogdesigner/lrdialogdesigner.cpp" line="101"/>
+        <location filename="../limereport/dialogdesigner/lrdialogdesigner.cpp" line="104"/>
         <source>Action Editor</source>
         <translation>Editeur d&apos;actions</translation>
     </message>
@@ -1194,417 +1194,417 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::EnumPropItem</name>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="88"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="100"/>
         <source>Default</source>
         <translation>Défaut</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="89"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="101"/>
         <source>Portrait</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="90"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="102"/>
         <source>Landscape</source>
         <translation>Paysage</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="91"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="103"/>
         <source>NoneAutoWidth</source>
         <translation>Aucune largeur automatique</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="92"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="104"/>
         <source>MaxWordLength</source>
         <translation>Longueur de mot maximale</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="93"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="105"/>
         <source>MaxStringLength</source>
         <translation>Longueur de chaîne maximale</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="94"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="106"/>
         <source>TransparentMode</source>
         <translation>Mode transparent</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="95"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="107"/>
         <source>OpaqueMode</source>
         <translation>Mode opaque</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="96"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="108"/>
         <source>Angle0</source>
         <translation>Angle 0°</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="97"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="109"/>
         <source>Angle90</source>
         <translation>Angle 90°</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="98"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="110"/>
         <source>Angle180</source>
         <translation>Angle 180°</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="99"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="111"/>
         <source>Angle270</source>
         <translation>Angle 270°</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="100"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="112"/>
         <source>Angle45</source>
         <translation>Angle 45°</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="101"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="113"/>
         <source>Angle315</source>
         <translation>Angle 315°</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="102"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="114"/>
         <source>DateTime</source>
         <translation>Date &amp; Heure</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="103"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="115"/>
         <source>Double</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="104"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="116"/>
         <source>NoBrush</source>
         <translation>Aucun motif</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="105"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="117"/>
         <source>SolidPattern</source>
         <translation>Motif solide</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="106"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="118"/>
         <source>Dense1Pattern</source>
         <translation>Motif dense 1</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="107"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="119"/>
         <source>Dense2Pattern</source>
         <translation>Motif dense 2</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="108"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="120"/>
         <source>Dense3Pattern</source>
         <translation>Motif dense 3</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="109"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="121"/>
         <source>Dense4Pattern</source>
         <translation>Motif dense 4</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="110"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="122"/>
         <source>Dense5Pattern</source>
         <translation>Motif dense 5</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="111"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="123"/>
         <source>Dense6Pattern</source>
         <translation>Motif dense 6</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="112"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="124"/>
         <source>Dense7Pattern</source>
         <translation>Motif dense 7</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="113"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="125"/>
         <source>HorPattern</source>
         <translation>Motif horizontal</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="114"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="126"/>
         <source>VerPattern</source>
         <translation>Motif vertical</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="115"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="127"/>
         <source>CrossPattern</source>
         <translation>Motif croisé</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="116"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="128"/>
         <source>BDiagPattern</source>
         <translation>Motif Diagonal B</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="117"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="129"/>
         <source>FDiagPattern</source>
         <translation>Motif diagonale F</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="118"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="130"/>
         <source>LeftToRight</source>
         <translation>De gauche à droite</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="119"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="131"/>
         <source>RightToLeft</source>
         <translation>De droite à gauche</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="120"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="132"/>
         <source>LayoutDirectionAuto</source>
         <translation>Orientation de mise en page auto</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="121"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="133"/>
         <source>LeftItemAlign</source>
         <translation>Aligner à gauche</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="122"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="134"/>
         <source>RightItemAlign</source>
         <translation>Aligner l&apos;élement à droite</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="123"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="135"/>
         <source>CenterItemAlign</source>
         <translation>Aligner au centre</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="124"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="136"/>
         <source>ParentWidthItemAlign</source>
         <translation>Aligner à la largeur du parent</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="125"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="137"/>
         <source>DesignedItemAlign</source>
         <translation>Alignement par défaut</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="126"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="138"/>
         <source>HorizontalLine</source>
         <translation>Ligne horizontale</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="127"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="139"/>
         <source>VerticalLine</source>
         <translation>Ligne verticale</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="128"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="140"/>
         <source>Ellipse</source>
         <translation>Ellipse</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="129"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="141"/>
         <source>Rectangle</source>
         <translation>Rectangle</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="130"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="142"/>
         <source>Page</source>
         <translation>Page</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="131"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="143"/>
         <source>Band</source>
         <translation>Bande</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="132"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="144"/>
         <source>Horizontal</source>
         <translation>Horizontal</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="133"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="145"/>
         <source>Vertical</source>
         <translation>Vertical</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="134"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="146"/>
         <source>VerticalUniform</source>
         <translation>Uniforme verticale</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="135"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="147"/>
         <source>Pie</source>
         <translation>Sphère</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="136"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="148"/>
         <source>VerticalBar</source>
         <translation>Barre verticale</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="137"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="149"/>
         <source>HorizontalBar</source>
         <translation>Barre horizontale</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="147"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="159"/>
         <source>GridLines</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="148"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="160"/>
         <source>Lines</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="149"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="161"/>
         <source>Solid</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="150"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="162"/>
         <source>NoStyle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="151"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="163"/>
         <source>Dashed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="152"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="164"/>
         <source>Dot</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="153"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="165"/>
         <source>DashDot</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="154"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="166"/>
         <source>DashDotDot</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="155"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="167"/>
         <source>Doubled</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="156"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="168"/>
         <source>LegendPoints</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="157"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="169"/>
         <source>LegendLines</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="158"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="170"/>
         <source>LegendAlignRightCenter</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="159"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="171"/>
         <source>LegendAlignRightTop</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="160"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="172"/>
         <source>LegendAlignRightBottom</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="161"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="173"/>
         <source>LegendAlignBottomRight</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="162"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="174"/>
         <source>LegendAlignBottomCenter</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="163"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="175"/>
         <source>LegendAlignBottomLeft</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="164"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="176"/>
         <source>SolidLine</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="165"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="177"/>
         <source>NoPen</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="166"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="178"/>
         <source>DashLine</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="167"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="179"/>
         <source>DotLine</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="168"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="180"/>
         <source>DashDotLine</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="169"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="181"/>
         <source>DashDotDotLine</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="170"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="182"/>
         <source>CustomDashLine</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="138"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="150"/>
         <source>TitleAlignLeft</source>
         <translation>Aligner le titre à gauche</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="139"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="151"/>
         <source>TitleAlignRight</source>
         <translation>Aligner le titre à droite</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="140"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="152"/>
         <source>TitleAlignCenter</source>
         <translation>Aligner le titre au centre</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="141"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="153"/>
         <source>Layout</source>
         <translation>Disposition</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="142"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="154"/>
         <source>Table</source>
         <translation>Tableau</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="143"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="155"/>
         <source>Millimeters</source>
         <translation>Millimètres</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="144"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="156"/>
         <source>Inches</source>
         <translation>Pouces</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="145"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="157"/>
         <source>Scale</source>
         <translation>Échèlle</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="146"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="158"/>
         <source>Split</source>
         <translation>Diviser</translation>
     </message>
@@ -1612,32 +1612,32 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::FlagsPropItem</name>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrflagspropitem.cpp" line="120"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrflagspropitem.cpp" line="144"/>
         <source>NoLine</source>
         <translation>Aucune ligne</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrflagspropitem.cpp" line="121"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrflagspropitem.cpp" line="145"/>
         <source>TopLine</source>
         <translation>Ligne supérieur</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrflagspropitem.cpp" line="122"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrflagspropitem.cpp" line="146"/>
         <source>BottomLine</source>
         <translation>Ligne inférieur</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrflagspropitem.cpp" line="123"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrflagspropitem.cpp" line="147"/>
         <source>LeftLine</source>
         <translation>Ligne gauche</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrflagspropitem.cpp" line="124"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrflagspropitem.cpp" line="148"/>
         <source>RightLine</source>
         <translation>Ligne droite</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrflagspropitem.cpp" line="125"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrflagspropitem.cpp" line="149"/>
         <source>AllLines</source>
         <translation>Toutes les lignes</translation>
     </message>
@@ -1645,17 +1645,17 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::FontEditorWidget</name>
     <message>
-        <location filename="../limereport/items/editors/lrfonteditorwidget.cpp" line="76"/>
+        <location filename="../limereport/items/editors/lrfonteditorwidget.cpp" line="96"/>
         <source>Font bold</source>
         <translation>Gras</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lrfonteditorwidget.cpp" line="82"/>
+        <location filename="../limereport/items/editors/lrfonteditorwidget.cpp" line="102"/>
         <source>Font Italic</source>
         <translation>Italique</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lrfonteditorwidget.cpp" line="88"/>
+        <location filename="../limereport/items/editors/lrfonteditorwidget.cpp" line="108"/>
         <source>Font Underline</source>
         <translation>Souligné</translation>
     </message>
@@ -1663,27 +1663,27 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::FontPropItem</name>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrfontpropitem.cpp" line="54"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrfontpropitem.cpp" line="61"/>
         <source>bold</source>
         <translation>Gras</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrfontpropitem.cpp" line="55"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrfontpropitem.cpp" line="63"/>
         <source>italic</source>
         <translation>Italique</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrfontpropitem.cpp" line="56"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrfontpropitem.cpp" line="65"/>
         <source>underline</source>
         <translation>Souligné</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrfontpropitem.cpp" line="57"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrfontpropitem.cpp" line="68"/>
         <source>size</source>
         <translation>Taille</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrfontpropitem.cpp" line="58"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrfontpropitem.cpp" line="70"/>
         <source>family</source>
         <translation>Police</translation>
     </message>
@@ -1691,7 +1691,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::GroupBandFooter</name>
     <message>
-        <location filename="../limereport/bands/lrgroupbands.cpp" line="205"/>
+        <location filename="../limereport/bands/lrgroupbands.cpp" line="195"/>
         <source>GroupFooter</source>
         <translation>Pied de groupe</translation>
     </message>
@@ -1699,17 +1699,17 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::GroupBandHeader</name>
     <message>
-        <location filename="../limereport/bands/lrgroupbands.cpp" line="67"/>
+        <location filename="../limereport/bands/lrgroupbands.cpp" line="72"/>
         <source>GroupHeader</source>
         <translation>En-tête de groupe</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrgroupbands.cpp" line="142"/>
+        <location filename="../limereport/bands/lrgroupbands.cpp" line="139"/>
         <source>Group field not found</source>
         <translation>Champ de groupe non trouvé</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrgroupbands.cpp" line="158"/>
+        <location filename="../limereport/bands/lrgroupbands.cpp" line="157"/>
         <source>Datasource &quot;%1&quot; not found!</source>
         <translation>Source de donnée &quot;%1&quot; introuvable!</translation>
     </message>
@@ -1717,12 +1717,12 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::GroupFunction</name>
     <message>
-        <location filename="../limereport/lrgroupfunctions.cpp" line="69"/>
+        <location filename="../limereport/lrgroupfunctions.cpp" line="70"/>
         <source>Field &quot;%1&quot; not found</source>
         <translation>Champ %1 introuvable</translation>
     </message>
     <message>
-        <location filename="../limereport/lrgroupfunctions.cpp" line="87"/>
+        <location filename="../limereport/lrgroupfunctions.cpp" line="88"/>
         <source>Variable &quot;%1&quot; not found</source>
         <translation>Variable %1 introuvable</translation>
     </message>
@@ -1732,7 +1732,7 @@ p, li { white-space: pre-wrap; }
         <translation>Syntaxe incorrecte du script &quot;%1&quot; </translation>
     </message>
     <message>
-        <location filename="../limereport/lrgroupfunctions.cpp" line="112"/>
+        <location filename="../limereport/lrgroupfunctions.cpp" line="114"/>
         <source>Item &quot;%1&quot; not found</source>
         <translation>Elément &quot;%1&quot; introuvable</translation>
     </message>
@@ -1740,29 +1740,29 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::ImageItem</name>
     <message>
-        <location filename="../limereport/items/lrimageitem.cpp" line="92"/>
-        <location filename="../limereport/items/lrimageitem.cpp" line="108"/>
+        <location filename="../limereport/items/lrimageitem.cpp" line="100"/>
+        <location filename="../limereport/items/lrimageitem.cpp" line="115"/>
         <source>Edit</source>
         <translation>Edition</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrimageitem.cpp" line="97"/>
         <location filename="../limereport/items/lrimageitem.cpp" line="105"/>
+        <location filename="../limereport/items/lrimageitem.cpp" line="112"/>
         <source>Watermark</source>
         <translation>Filigrane</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrimageitem.cpp" line="168"/>
+        <location filename="../limereport/items/lrimageitem.cpp" line="173"/>
         <source>Images (*.gif *.icns *.ico *.jpeg *.tga *.tiff *.wbmp *.webp *.png *.jpg *.bmp);;All(*.*)</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrimageitem.cpp" line="386"/>
+        <location filename="../limereport/items/lrimageitem.cpp" line="375"/>
         <source>Image</source>
         <translation>Image</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrimageitem.cpp" line="386"/>
+        <location filename="../limereport/items/lrimageitem.cpp" line="373"/>
         <source>Ext.</source>
         <translation>Externe.</translation>
     </message>
@@ -1770,12 +1770,12 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::ItemLocationPropItem</name>
     <message>
-        <location filename="../limereport/items/lrsubitemparentpropitem.cpp" line="51"/>
+        <location filename="../limereport/items/lrsubitemparentpropitem.cpp" line="59"/>
         <source>Band</source>
         <translation>Bande</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrsubitemparentpropitem.cpp" line="52"/>
+        <location filename="../limereport/items/lrsubitemparentpropitem.cpp" line="60"/>
         <source>Page</source>
         <translation>Page</translation>
     </message>
@@ -1783,52 +1783,52 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::ItemsAlignmentEditorWidget</name>
     <message>
-        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="120"/>
+        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="151"/>
         <source>Bring to top</source>
         <translation>Placer au premier-plan</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="125"/>
+        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="156"/>
         <source>Send to back</source>
         <translation>Placer en arrière-plan</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="130"/>
+        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="161"/>
         <source>Align to left</source>
         <translation>Aligner à gauche</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="135"/>
+        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="166"/>
         <source>Align to right</source>
         <translation>Aligner à droite</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="140"/>
+        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="171"/>
         <source>Align to vertical center</source>
         <translation>Aligner au centre vertical</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="145"/>
+        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="176"/>
         <source>Align to top</source>
         <translation>Aligner en haut</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="150"/>
+        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="181"/>
         <source>Align to bottom</source>
         <translation>Aligner en bas</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="155"/>
+        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="186"/>
         <source>Align to horizontal center</source>
         <translation>Aligner au centre horizontal</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="160"/>
+        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="191"/>
         <source>Set same height</source>
         <translation>Définir la même hauteur</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="165"/>
+        <location filename="../limereport/items/editors/lritemsaligneditorwidget.cpp" line="196"/>
         <source>Set same width</source>
         <translation>Définir la même largeur</translation>
     </message>
@@ -1836,37 +1836,37 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::ItemsBordersEditorWidget</name>
     <message>
-        <location filename="../limereport/items/editors/lritemsborderseditorwidget.cpp" line="92"/>
+        <location filename="../limereport/items/editors/lritemsborderseditorwidget.cpp" line="91"/>
         <source>Top line</source>
         <translation>ligne haute</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lritemsborderseditorwidget.cpp" line="98"/>
+        <location filename="../limereport/items/editors/lritemsborderseditorwidget.cpp" line="97"/>
         <source>Bottom line</source>
         <translation>Ligne basse</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lritemsborderseditorwidget.cpp" line="104"/>
+        <location filename="../limereport/items/editors/lritemsborderseditorwidget.cpp" line="103"/>
         <source>Left line</source>
         <translation>Ligne gauche</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lritemsborderseditorwidget.cpp" line="110"/>
+        <location filename="../limereport/items/editors/lritemsborderseditorwidget.cpp" line="109"/>
         <source>Right line</source>
         <translation>Ligne droite</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lritemsborderseditorwidget.cpp" line="118"/>
+        <location filename="../limereport/items/editors/lritemsborderseditorwidget.cpp" line="117"/>
         <source>No borders</source>
         <translation>Aucune bordure</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lritemsborderseditorwidget.cpp" line="123"/>
+        <location filename="../limereport/items/editors/lritemsborderseditorwidget.cpp" line="122"/>
         <source>All borders</source>
         <translation>Toutes les bordures</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lritemsborderseditorwidget.cpp" line="128"/>
+        <location filename="../limereport/items/editors/lritemsborderseditorwidget.cpp" line="127"/>
         <source>Edit border</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1874,12 +1874,12 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::MasterDetailProxyModel</name>
     <message>
-        <location filename="../limereport/lrdatadesignintf.cpp" line="623"/>
+        <location filename="../limereport/lrdatadesignintf.cpp" line="663"/>
         <source>Field: &quot;%1&quot; not found in &quot;%2&quot; child datasource</source>
         <translation>Le champ: &quot;%1&quot;est introuvable dans la source de donnée enfant &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatadesignintf.cpp" line="637"/>
+        <location filename="../limereport/lrdatadesignintf.cpp" line="677"/>
         <source>Field: &quot;%1&quot; not found in &quot;%2&quot; master datasource</source>
         <translation>Le champ: &quot;%1&quot;est introuvable dans la source de donnée principale &quot;%2&quot;</translation>
     </message>
@@ -1887,7 +1887,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::ModelToDataSource</name>
     <message>
-        <location filename="../limereport/lrdatadesignintf.cpp" line="363"/>
+        <location filename="../limereport/lrdatadesignintf.cpp" line="374"/>
         <source>model is destroyed</source>
         <translation>Le modèle a été supprimé</translation>
     </message>
@@ -1895,7 +1895,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::ObjectBrowser</name>
     <message>
-        <location filename="../limereport/objectsbrowser/lrobjectbrowser.cpp" line="47"/>
+        <location filename="../limereport/objectsbrowser/lrobjectbrowser.cpp" line="52"/>
         <source>Objects</source>
         <translation>Objets</translation>
     </message>
@@ -1903,17 +1903,17 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::ObjectInspectorWidget</name>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectinspectorwidget.cpp" line="194"/>
+        <location filename="../limereport/objectinspector/lrobjectinspectorwidget.cpp" line="196"/>
         <source>Clear</source>
         <translation>Effacer</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectinspectorwidget.cpp" line="197"/>
+        <location filename="../limereport/objectinspector/lrobjectinspectorwidget.cpp" line="199"/>
         <source>Filter</source>
         <translation>Filtrer</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectinspectorwidget.cpp" line="203"/>
+        <location filename="../limereport/objectinspector/lrobjectinspectorwidget.cpp" line="206"/>
         <source>Translate properties</source>
         <translation>Traduire les popriétés</translation>
     </message>
@@ -1921,7 +1921,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::PDFExporter</name>
     <message>
-        <location filename="../limereport/exporters/lrpdfexporter.h" line="27"/>
+        <location filename="../limereport/exporters/lrpdfexporter.h" line="20"/>
         <source>Export to PDF</source>
         <translation>Exporter au format PDF</translation>
     </message>
@@ -2042,19 +2042,19 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::PageFooter</name>
     <message>
-        <location filename="../limereport/bands/lrpagefooter.cpp" line="55"/>
+        <location filename="../limereport/bands/lrpagefooter.cpp" line="57"/>
         <source>Page Footer</source>
         <translation>Pied de page</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrpagefooter.cpp" line="72"/>
-        <location filename="../limereport/bands/lrpagefooter.cpp" line="84"/>
+        <location filename="../limereport/bands/lrpagefooter.cpp" line="71"/>
+        <location filename="../limereport/bands/lrpagefooter.cpp" line="82"/>
         <source>Print on first page</source>
         <translation>Imprimer dans la première page</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrpagefooter.cpp" line="76"/>
-        <location filename="../limereport/bands/lrpagefooter.cpp" line="87"/>
+        <location filename="../limereport/bands/lrpagefooter.cpp" line="75"/>
+        <location filename="../limereport/bands/lrpagefooter.cpp" line="85"/>
         <source>Print on last page</source>
         <translation>Imprimer dans la dernière page</translation>
     </message>
@@ -2062,7 +2062,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::PageHeader</name>
     <message>
-        <location filename="../limereport/bands/lrpageheader.cpp" line="57"/>
+        <location filename="../limereport/bands/lrpageheader.cpp" line="59"/>
         <source>Page Header</source>
         <translation>En-tête de page</translation>
     </message>
@@ -2070,43 +2070,43 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::PageItemDesignIntf</name>
     <message>
-        <location filename="../limereport/lrpageitemdesignintf.cpp" line="750"/>
-        <location filename="../limereport/lrpageitemdesignintf.cpp" line="799"/>
+        <location filename="../limereport/lrpageitemdesignintf.cpp" line="731"/>
+        <location filename="../limereport/lrpageitemdesignintf.cpp" line="778"/>
         <source>Edit</source>
         <translation type="unfinished">Edition</translation>
     </message>
     <message>
-        <location filename="../limereport/lrpageitemdesignintf.cpp" line="746"/>
+        <location filename="../limereport/lrpageitemdesignintf.cpp" line="727"/>
         <source>Paste</source>
         <translation>Coller</translation>
     </message>
     <message>
-        <location filename="../limereport/lrpageitemdesignintf.cpp" line="755"/>
-        <location filename="../limereport/lrpageitemdesignintf.cpp" line="783"/>
+        <location filename="../limereport/lrpageitemdesignintf.cpp" line="735"/>
+        <location filename="../limereport/lrpageitemdesignintf.cpp" line="762"/>
         <source>Page is TOC</source>
         <translation>Table de contenus</translation>
     </message>
     <message>
-        <location filename="../limereport/lrpageitemdesignintf.cpp" line="759"/>
-        <location filename="../limereport/lrpageitemdesignintf.cpp" line="786"/>
+        <location filename="../limereport/lrpageitemdesignintf.cpp" line="739"/>
+        <location filename="../limereport/lrpageitemdesignintf.cpp" line="765"/>
         <source>Reset page number</source>
         <translation>Réinitialiser le numéro de page</translation>
     </message>
     <message>
-        <location filename="../limereport/lrpageitemdesignintf.cpp" line="763"/>
-        <location filename="../limereport/lrpageitemdesignintf.cpp" line="789"/>
+        <location filename="../limereport/lrpageitemdesignintf.cpp" line="743"/>
+        <location filename="../limereport/lrpageitemdesignintf.cpp" line="768"/>
         <source>Full page</source>
         <translation>Page entière</translation>
     </message>
     <message>
-        <location filename="../limereport/lrpageitemdesignintf.cpp" line="767"/>
-        <location filename="../limereport/lrpageitemdesignintf.cpp" line="792"/>
+        <location filename="../limereport/lrpageitemdesignintf.cpp" line="747"/>
+        <location filename="../limereport/lrpageitemdesignintf.cpp" line="771"/>
         <source>Set page size to printer</source>
         <translation>Adapterr la taille de la page à l&apos;imprimante</translation>
     </message>
     <message>
-        <location filename="../limereport/lrpageitemdesignintf.cpp" line="771"/>
-        <location filename="../limereport/lrpageitemdesignintf.cpp" line="796"/>
+        <location filename="../limereport/lrpageitemdesignintf.cpp" line="751"/>
+        <location filename="../limereport/lrpageitemdesignintf.cpp" line="775"/>
         <source>Mix with prior page</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2119,12 +2119,12 @@ p, li { white-space: pre-wrap; }
         <translation>Formulaire</translation>
     </message>
     <message>
-        <location filename="../limereport/lrpreviewreportwidget.cpp" line="130"/>
+        <location filename="../limereport/lrpreviewreportwidget.cpp" line="129"/>
         <source>%1 file name</source>
         <translation>%1 nom de fichier</translation>
     </message>
     <message>
-        <location filename="../limereport/lrpreviewreportwidget.cpp" line="289"/>
+        <location filename="../limereport/lrpreviewreportwidget.cpp" line="287"/>
         <source>Report file name</source>
         <translation>Nom du fichier du rapport</translation>
     </message>
@@ -2288,37 +2288,37 @@ p, li { white-space: pre-wrap; }
         <translation>Supprimer</translation>
     </message>
     <message>
-        <location filename="../limereport/lrpreviewreportwindow.cpp" line="63"/>
+        <location filename="../limereport/lrpreviewreportwindow.cpp" line="67"/>
         <source>Printing</source>
         <translation>Impression en cours</translation>
     </message>
     <message>
-        <location filename="../limereport/lrpreviewreportwindow.cpp" line="81"/>
+        <location filename="../limereport/lrpreviewreportwindow.cpp" line="85"/>
         <source>Page: </source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrpreviewreportwindow.cpp" line="104"/>
+        <location filename="../limereport/lrpreviewreportwindow.cpp" line="110"/>
         <source>Font</source>
         <translation>Police</translation>
     </message>
     <message>
-        <location filename="../limereport/lrpreviewreportwindow.cpp" line="107"/>
+        <location filename="../limereport/lrpreviewreportwindow.cpp" line="114"/>
         <source>Text align</source>
         <translation>Alignement de texte</translation>
     </message>
     <message>
-        <location filename="../limereport/lrpreviewreportwindow.cpp" line="185"/>
+        <location filename="../limereport/lrpreviewreportwindow.cpp" line="193"/>
         <source> of %1</source>
         <translation> de %1</translation>
     </message>
     <message>
-        <location filename="../limereport/lrpreviewreportwindow.cpp" line="292"/>
+        <location filename="../limereport/lrpreviewreportwindow.cpp" line="287"/>
         <source>Attention</source>
         <translation>Attention</translation>
     </message>
     <message>
-        <location filename="../limereport/lrpreviewreportwindow.cpp" line="292"/>
+        <location filename="../limereport/lrpreviewreportwindow.cpp" line="287"/>
         <source>The printing is in process</source>
         <translation>L&apos;impresion est en cours</translation>
     </message>
@@ -2326,7 +2326,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::ProxyHolder</name>
     <message>
-        <location filename="../limereport/lrdatadesignintf.cpp" line="562"/>
+        <location filename="../limereport/lrdatadesignintf.cpp" line="600"/>
         <source>Datasource has been invalidated</source>
         <translation>La source de donnée n&apos;a pas été validée</translation>
     </message>
@@ -2334,689 +2334,689 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::QObjectPropertyModel</name>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="40"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="41"/>
         <source>leftMargin</source>
         <translation>Marge à gauche</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="41"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="42"/>
         <source>rightMargin</source>
         <translation>Marge à droite</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="42"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="43"/>
         <source>topMargin</source>
         <translation>Marge en haut</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="43"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="44"/>
         <source>bottomMargin</source>
         <translation>Marge en bas</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="44"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="45"/>
         <source>objectName</source>
         <translation>Nom de l&apos;objet</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="45"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="46"/>
         <source>borders</source>
         <translation>Bordures</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="46"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="47"/>
         <source>geometry</source>
         <translation>Géométrie</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="47"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="48"/>
         <source>itemAlign</source>
         <translation>Alignement de l&apos;élément</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="48"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="49"/>
         <source>pageOrientation</source>
         <translation>Orientation de la page</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="49"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="50"/>
         <source>pageSize</source>
         <translation>Taille de la page</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="50"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="51"/>
         <source>TopLine</source>
         <translation>Ligne supérieur</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="51"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="52"/>
         <source>BottomLine</source>
         <translation>Ligne inférieur</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="52"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="53"/>
         <source>LeftLine</source>
         <translation>Ligne gauche</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="53"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="54"/>
         <source>RightLine</source>
         <translation>Ligne droite</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="54"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="55"/>
         <source>reprintOnEachPage</source>
         <translation>Imprimer dans chaque page</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="55"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="56"/>
         <source>borderLineSize</source>
         <translation>Taille de la ligne de bordure</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="56"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="57"/>
         <source>autoHeight</source>
         <translation>Hauteur automatique</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="57"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="58"/>
         <source>backgroundColor</source>
         <translation>Couleur de fond</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="58"/>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="93"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="59"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="94"/>
         <source>columnCount</source>
         <translation>Nombre de colonne</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="59"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="60"/>
         <source>columnsFillDirection</source>
         <translation>Orientation de remplissage des colonnes</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="60"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="61"/>
         <source>datasource</source>
         <translation>Source de donnée</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="61"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="62"/>
         <source>keepBottomSpace</source>
         <translation>Garder l&apos;espace inférieur</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="62"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="63"/>
         <source>keepFooterTogether</source>
         <translation>Joindre avec le pied de page</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="63"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="64"/>
         <source>keepSubdetailTogether</source>
         <translation>Joindre avec le sous-détail</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="64"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="65"/>
         <source>printIfEmpty</source>
         <translation>Imprimer si vide</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="65"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="66"/>
         <source>sliceLastRow</source>
         <translation>Couper la dernière rangée</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="66"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="67"/>
         <source>splittable</source>
         <translation>Divisible</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="67"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="68"/>
         <source>alignment</source>
         <translation>Alignement</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="68"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="69"/>
         <source>angle</source>
         <translation>Angle</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="69"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="70"/>
         <source>autoWidth</source>
         <translation>Largeur automatique</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="70"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="71"/>
         <source>backgroundMode</source>
         <translation>Motif de fond</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="71"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="72"/>
         <source>backgroundOpacity</source>
         <translation>Transparence de fond</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="72"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="73"/>
         <source>content</source>
         <translation>Contenu</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="73"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="74"/>
         <source>font</source>
         <translation>Police</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="74"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="75"/>
         <source>fontColor</source>
         <translation>Couleur de police</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="75"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="76"/>
         <source>foregroundOpacity</source>
         <translation>Transparence de premier-plan</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="76"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="77"/>
         <source>itemLocation</source>
         <translation>Emplacement de l&apos;élément</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="77"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="78"/>
         <source>margin</source>
         <translation>Marge</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="78"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="79"/>
         <source>stretchToMaxHeight</source>
         <translation>Etirer à la hauteur maximale</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="79"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="80"/>
         <source>trimValue</source>
         <translation>Valeur d&apos;ajustement</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="80"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="81"/>
         <source>lineWidth</source>
         <translation>Largeur de ligne</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="81"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="82"/>
         <source>opacity</source>
         <translation>Transparence</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="82"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="83"/>
         <source>penStyle</source>
         <translation>Style de pinceau</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="83"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="84"/>
         <source>shape</source>
         <translation>Forme</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="84"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="85"/>
         <source>shapeBrush</source>
         <translation>Forme du pinceau</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="85"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="86"/>
         <source>shapeBrushColor</source>
         <translation>Couleur du pinceau</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="86"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="87"/>
         <source>gridStep</source>
         <translation>Grille</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="87"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="88"/>
         <source>fullPage</source>
         <translation>Page entière</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="88"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="89"/>
         <source>oldPrintMode</source>
         <translation>Mode d&apos;impression classique</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="89"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="90"/>
         <source>borderColor</source>
         <translation>Couleur de bordure</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="90"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="91"/>
         <source>resetPageNumber</source>
         <translation>Réinitialiser le numéro de page</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="91"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="92"/>
         <source>alternateBackgroundColor</source>
         <translation>Couleurs de fond alternative</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="92"/>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="99"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="93"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="100"/>
         <source>backgroundBrushStyle</source>
         <translation>Remplissage de la forme</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="94"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="95"/>
         <source>startFromNewPage</source>
         <translation>Démarrer depuis une nouvelle page</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="95"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="96"/>
         <source>startNewPage</source>
         <translation>Démarrer une nouvelle page</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="96"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="97"/>
         <source>adaptFontToSize</source>
         <translation>Adapter la police à la taille</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="97"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="98"/>
         <source>allowHTML</source>
         <translation>Interpréter HTML</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="98"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="99"/>
         <source>allowHTMLInFields</source>
         <translation>Interpréter HTML dans les champs</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="100"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="101"/>
         <source>followTo</source>
         <translation>Suivre pour</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="101"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="102"/>
         <source>format</source>
         <translation>Format</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="102"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="103"/>
         <source>lineSpacing</source>
         <translation>Interligne</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="103"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="104"/>
         <source>textIndent</source>
         <translation>Indentation de texte</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="104"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="105"/>
         <source>textLayoutDirection</source>
         <translation>Orientation du texte</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="105"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="106"/>
         <source>underlineLineSize</source>
         <translation>Taille de soulignement</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="106"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="107"/>
         <source>underlines</source>
         <translation>Soulignes</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="107"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="108"/>
         <source>valueType</source>
         <translation>Type de valeur</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="108"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="109"/>
         <source>securityLevel</source>
         <translation>Niveau de sécurité</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="109"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="110"/>
         <source>testValue</source>
         <translation>Valeur de test</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="110"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="111"/>
         <source>whitespace</source>
         <translation>Espace</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="111"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="112"/>
         <source>resourcePath</source>
         <translation>Chemin de ressources</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="112"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="113"/>
         <source>scale</source>
         <translation>Echelle</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="113"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="114"/>
         <source>cornerRadius</source>
         <translation>Rayon d&apos;angle</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="114"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="115"/>
         <source>shapeColor</source>
         <translation>Couleur de forme</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="115"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="116"/>
         <source>layoutType</source>
         <translation>Type de mise en page</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="116"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="117"/>
         <source>barcodeType</source>
         <translation>Type de code barre</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="117"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="118"/>
         <source>barcodeWidth</source>
         <translation>Largeur de code barre</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="118"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="119"/>
         <source>foregroundColor</source>
         <translation>Couleur de premier-plan</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="119"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="120"/>
         <source>inputMode</source>
         <translation>Mode de saisie</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="120"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="121"/>
         <source>pdf417CodeWords</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="121"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="122"/>
         <source>autoSize</source>
         <translation>Taille automatique</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="122"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="123"/>
         <source>center</source>
         <translation>Centrer</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="123"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="124"/>
         <source>field</source>
         <translation>Champ</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="124"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="125"/>
         <source>image</source>
         <translation>Image</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="125"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="126"/>
         <source>keepAspectRatio</source>
         <translation>Conserver les proportions</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="126"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="127"/>
         <source>columnsCount</source>
         <translation>Nombre de colonnes</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="127"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="128"/>
         <source>useAlternateBackgroundColor</source>
         <translation>Couleurs de fond alternative</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="128"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="129"/>
         <source>printBeforePageHeader</source>
         <translation>Imprimer avant le pied de page</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="129"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="130"/>
         <source>maxScalePercent</source>
         <translation>Pourcentage d&apos;échelle maximal</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="130"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="131"/>
         <source>printOnFirstPage</source>
         <translation>Imprimer dans la première page</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="131"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="132"/>
         <source>printOnLastPage</source>
         <translation>Imprimer dans la dernière page</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="132"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="133"/>
         <source>printAlways</source>
         <translation>Toujours imprimé</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="133"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="134"/>
         <source>repeatOnEachRow</source>
         <translation>Répéter dans chaque ligne</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="134"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="135"/>
         <source>condition</source>
         <translation>Condition</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="135"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="136"/>
         <source>groupFieldName</source>
         <translation>Nom du champ de groupe</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="136"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="137"/>
         <source>keepGroupTogether</source>
         <translation>Joindre avec le groupe</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="137"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="138"/>
         <source>endlessHeight</source>
         <translation>Hauteur illimitée</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="138"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="139"/>
         <source>extendedHeight</source>
         <translation>Hauteur étendue</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="139"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="140"/>
         <source>isExtendedInDesignMode</source>
         <translation>Mode de style étendu</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="140"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="141"/>
         <source>pageIsTOC</source>
         <translation>Table des contenus</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="141"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="142"/>
         <source>setPageSizeToPrinter</source>
         <translation>Adapterr la taille de la page à l&apos;imprimante</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="142"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="143"/>
         <source>fillInSecondPass</source>
         <translation>Remplir le deuxieme passage</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="143"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="144"/>
         <source>chartTitle</source>
         <translation>Titre du graphe</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="144"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="145"/>
         <source>chartType</source>
         <translation>Type de graphe</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="145"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="146"/>
         <source>drawLegendBorder</source>
         <translation>Dessiner les bordures de la légende</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="146"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="147"/>
         <source>labelsField</source>
         <translation>Libellé</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="147"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="148"/>
         <source>xAxisField</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="148"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="149"/>
         <source>legendAlign</source>
         <translation>Alignement de la légende</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="149"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="150"/>
         <source>series</source>
         <translation>Séries</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="150"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="151"/>
         <source>titleAlign</source>
         <translation>Alignement du titre</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="151"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="152"/>
         <source>watermark</source>
         <translation>Filigrane</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="152"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="153"/>
         <source>keepTopSpace</source>
         <translation>Garder l&apos;espace inférieur</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="153"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="154"/>
         <source>printable</source>
         <translation>Imprimable</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="154"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="155"/>
         <source>variable</source>
         <translation>Variable</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="155"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="156"/>
         <source>replaceCRwithBR</source>
         <translation>Remplacer CR par BR</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="156"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="157"/>
         <source>hideIfEmpty</source>
         <translation>Masquer si vide</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="157"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="158"/>
         <source>hideEmptyItems</source>
         <translation>Masquer les éléments vides</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="158"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="159"/>
         <source>useExternalPainter</source>
         <translation>Utiliser un dessin externe</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="159"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="160"/>
         <source>layoutSpacing</source>
         <translation>Espacement disposition</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="160"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="161"/>
         <source>printerName</source>
         <translation>Nom de l&apos;imprimante</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="161"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="162"/>
         <source>fontLetterSpacing</source>
         <translation>Interlettre</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="162"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="163"/>
         <source>hideText</source>
         <translation>Masquer le texte</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="163"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="164"/>
         <source>option3</source>
         <translation>Option 3</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="164"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="165"/>
         <source>units</source>
         <translation>Unités</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="165"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="166"/>
         <source>geometryLocked</source>
         <translation>Fixer la géométrie</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="166"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="167"/>
         <source>printBehavior</source>
         <translation>Méthode d&apos;impression</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="167"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="168"/>
         <source>shiftItems</source>
         <translation>Décaler les éléments</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="168"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="169"/>
         <source>showLegend</source>
         <translation>Afficher la légende</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="169"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="170"/>
         <source>seriesLineWidth</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="170"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="171"/>
         <source>drawPoints</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="171"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="172"/>
         <source>removeGap</source>
         <translation>Supprimer l&apos;espace</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="172"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="173"/>
         <source>dropPrinterMargins</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="173"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="174"/>
         <source>notPrintIfEmpty</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="174"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="175"/>
         <source>gridChartLines</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="175"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="176"/>
         <source>horizontalAxisOnTop</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="176"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="177"/>
         <source>mixWithPriorPage</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="177"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="178"/>
         <source>shadow</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="178"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="179"/>
         <source>borderStyle</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3026,12 +3026,12 @@ p, li { white-space: pre-wrap; }
         <translation>Propriété</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="278"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="279"/>
         <source>Property value</source>
         <translation>Valeur</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="498"/>
+        <location filename="../limereport/objectinspector/lrobjectitemmodel.cpp" line="497"/>
         <source>Warning</source>
         <translation>Avertissement</translation>
     </message>
@@ -3039,12 +3039,12 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::RectPropItem</name>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="82"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="116"/>
         <source>width</source>
         <translation>Largeur</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="83"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="118"/>
         <source>height</source>
         <translation>Hauteur</translation>
     </message>
@@ -3052,16 +3052,16 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::RectUnitPropItem</name>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="121"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="126"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="131"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="162"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="170"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="180"/>
         <source>width</source>
         <translation>Largeur</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="122"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="127"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="132"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="164"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="172"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="182"/>
         <source>height</source>
         <translation>Hauteur</translation>
     </message>
@@ -3069,27 +3069,27 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::ReportDesignWidget</name>
     <message>
-        <location filename="../limereport/lrreportdesignwidget.cpp" line="317"/>
+        <location filename="../limereport/lrreportdesignwidget.cpp" line="331"/>
         <source>Script</source>
         <translation>Script</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwidget.cpp" line="331"/>
+        <location filename="../limereport/lrreportdesignwidget.cpp" line="345"/>
         <source>Translations</source>
         <translation>Traductions</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwidget.cpp" line="500"/>
+        <location filename="../limereport/lrreportdesignwidget.cpp" line="506"/>
         <source>Report file name</source>
         <translation>Nom du rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwidget.cpp" line="531"/>
+        <location filename="../limereport/lrreportdesignwidget.cpp" line="533"/>
         <source>Error</source>
         <translation>Erreur</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwidget.cpp" line="531"/>
+        <location filename="../limereport/lrreportdesignwidget.cpp" line="533"/>
         <source>Wrong file format</source>
         <translation>Format de fichier incorrect</translation>
     </message>
@@ -3097,370 +3097,370 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::ReportDesignWindow</name>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="77"/>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="1443"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="75"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="1452"/>
         <source>Rendered %1 pages</source>
         <translation>%1 pages préparées</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="89"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="87"/>
         <source>Cancel report rendering</source>
         <translation>Annuler la préparation</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="154"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="163"/>
         <source>New Report</source>
         <translation>Nouveau rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="159"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="168"/>
         <source>New Report Page</source>
         <translation>Nouvelle page</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="163"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="172"/>
         <source>Delete Report Page</source>
         <translation>Supprimer une page</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="168"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="177"/>
         <source>Edit Mode</source>
         <translation>Mode d&apos;édition</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="175"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="184"/>
         <source>Undo</source>
         <translation>Annuler</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="181"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="190"/>
         <source>Redo</source>
         <translation>Répéter</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="187"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="196"/>
         <source>Copy</source>
         <translation>Copier</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="192"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="201"/>
         <source>Paste</source>
         <translation>Coller</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="197"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="206"/>
         <source>Cut</source>
         <translation>Couper</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="202"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="211"/>
         <source>Settings</source>
         <translation>Paramètres</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="206"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="215"/>
         <source>Use grid</source>
         <translation>Utiliser la grille</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="212"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="221"/>
         <source>Use magnet</source>
         <translation>Utiliser l&apos;aimant</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="219"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="227"/>
         <source>Text Item</source>
         <translation>Elément de texte</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="224"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="232"/>
         <source>Save Report</source>
         <translation>Enregistrer le rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="229"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="237"/>
         <source>Save Report As</source>
         <translation>Enregistrer le rapport sous</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="234"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="242"/>
         <source>Load Report</source>
         <translation>Ouvrir un rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="239"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="247"/>
         <source>Delete item</source>
         <translation>Supprimer élément</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="244"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="252"/>
         <source>Zoom In</source>
         <translation>Zoom avant</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="248"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="256"/>
         <source>Zoom Out</source>
         <translation>Zoom arrière</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="252"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="260"/>
         <source>Render Report</source>
         <translation>Afficher l&apos;aperçu du rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="261"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="269"/>
         <source>Edit layouts mode</source>
         <translation>Modifier le mode de mise en forme</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="266"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="274"/>
         <source>Horizontal layout</source>
         <translation>Mise en page horizontale</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="270"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="278"/>
         <source>Vertical layout</source>
         <translation>Disposition verticale</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="274"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="282"/>
         <source>About</source>
         <translation>A propos</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="278"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="286"/>
         <source>Hide left panel | Alt+L</source>
         <translation>Masquer le volet gauche</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="284"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="292"/>
         <source>Hide right panel | Alt+R</source>
         <translation>Masquer le volet droite</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="290"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="298"/>
         <source>Delete dialog</source>
         <translation>Supprimer la boite du dialogue</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="294"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="302"/>
         <source>Add new dialog</source>
         <translation>Ajouter une boite de dialogue</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="299"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="307"/>
         <source>Lock selected items</source>
         <translation>Verrouiller les éléments sélectionnés</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="305"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="312"/>
         <source>Unlock selected items</source>
         <translation>Déverrouiller les éléments sélectionnés</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="311"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="318"/>
         <source>Select one level items</source>
         <translation>Sélectionner un niveau d&apos;éléments</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="320"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="326"/>
         <source>Report Tools</source>
         <translation>Outils de rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="347"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="352"/>
         <source>Main Tools</source>
         <translation>Outils principales</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="383"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="388"/>
         <source>Font</source>
         <translation>Police</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="387"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="393"/>
         <source>Text alignment</source>
         <translation>Alignement de texte</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="391"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="398"/>
         <source>Items alignment</source>
         <translation>Alignement des éléments</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="398"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="408"/>
         <source>Borders</source>
         <translation>Bordures</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="430"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="438"/>
         <source>Report bands</source>
         <translation>Bandesde rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="434"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="442"/>
         <source>Report Header</source>
         <translation>En-tête du rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="439"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="447"/>
         <source>Report Footer</source>
         <translation>Pied de rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="444"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="452"/>
         <source>Page Header</source>
         <translation>En-tête de page</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="449"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="457"/>
         <source>Page Footer</source>
         <translation>Pied de page</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="454"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="462"/>
         <source>Data</source>
         <translation>Données</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="459"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="467"/>
         <source>Data Header</source>
         <translation>En-tête de données</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="465"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="473"/>
         <source>Data Footer</source>
         <translation>Pied de données</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="471"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="479"/>
         <source>SubDetail</source>
         <translation>Sous-détails</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="477"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="485"/>
         <source>SubDetailHeader</source>
         <translation>En-tête de sous-détails</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="483"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="491"/>
         <source>SubDetailFooter</source>
         <translation>Pied de sous-détails</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="489"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="497"/>
         <source>GroupHeader</source>
         <translation>En-tête de groupe</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="495"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="503"/>
         <source>GroupFooter</source>
         <translation>Pied de groupe</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="501"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="509"/>
         <source>Tear-off Band</source>
         <translation>Bande détachable</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="514"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="522"/>
         <source>File</source>
         <translation>Fichier</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="521"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="529"/>
         <source>Edit</source>
         <translation>Edition</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="532"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="540"/>
         <source>Info</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="534"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="542"/>
         <source>Recent Files</source>
         <translation>Fichiers récents</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="583"/>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="628"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="600"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="645"/>
         <source>Object Inspector</source>
         <translation>Inspecteur d&apos;objets</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="593"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="610"/>
         <source>Report structure</source>
         <translation>Structure du rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="608"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="625"/>
         <source>Widget Box</source>
         <translation>Boite de Widget</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="618"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="635"/>
         <source>Property Editor</source>
         <translation>Editeur de propriété</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="638"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="655"/>
         <source>Action Editor</source>
         <translation>Editeur d&apos;action</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="649"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="666"/>
         <source>Resource Editor</source>
         <translation>Editeur de ressource</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="660"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="677"/>
         <source>SignalSlot Editor</source>
         <translation>Editeur de Signaux &amp; Slots</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="670"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="687"/>
         <source>Dialog Designer Tools</source>
         <translation>Boite à outils du Designer</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="686"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="703"/>
         <source>Data Browser</source>
         <translation>Navigateur de données</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="700"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="717"/>
         <source>Script Browser</source>
         <translation>Navigateur de script</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="922"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="942"/>
         <source>Report has been modified! Do you want save the report?</source>
         <translation>Le rapport a été modifié! Voulez-vous l&apos;enregistrer?</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="1159"/>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="1175"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="1193"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="1212"/>
         <source>Report file name</source>
         <translation>Nom du fichier du rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="1600"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="1592"/>
         <source>Attention</source>
         <translation>Attention</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="1600"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="1592"/>
         <source>The rendering is in process</source>
         <translation>La préparation du rapport est en cours</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="1538"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="1539"/>
         <source>Warning</source>
         <translation>Avertissement</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="1538"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="1540"/>
         <source>File &quot;%1&quot; not found!</source>
         <translation>Fichier &quot;%1&quot; introuvable!</translation>
     </message>
@@ -3468,27 +3468,42 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>LimeReport::ReportEnginePrivate</name>
     <message>
-        <location filename="../limereport/lrreportengine.cpp" line="87"/>
+        <location filename="../limereport/lrreportengine.cpp" line="93"/>
         <source>Preview</source>
         <translation>Aperçu avant impression</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportengine.cpp" line="228"/>
+        <location filename="../limereport/lrreportengine.cpp" line="236"/>
         <source>Error</source>
         <translation>Erreur</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportengine.cpp" line="471"/>
+        <location filename="../limereport/lrreportengine.cpp" line="272"/>
+        <source>Start render</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../limereport/lrreportengine.cpp" line="272"/>
+        <source>Cancel</source>
+        <translation type="unfinished">Annuler</translation>
+    </message>
+    <message>
+        <location filename="../limereport/lrreportengine.cpp" line="282"/>
+        <source> page rendered</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../limereport/lrreportengine.cpp" line="515"/>
         <source>%1 file name</source>
         <translation>%1 nom de fichier</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportengine.cpp" line="680"/>
+        <location filename="../limereport/lrreportengine.cpp" line="729"/>
         <source>Report File Change</source>
         <translation>Nom du fichier changé</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportengine.cpp" line="681"/>
+        <location filename="../limereport/lrreportengine.cpp" line="730"/>
         <source>The report file &quot;%1&quot; has changed names or been deleted.
 
 This preview is no longer valid.</source>
@@ -3497,12 +3512,12 @@ This preview is no longer valid.</source>
 Cet aperçu n&apos;est plus valide.</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportengine.cpp" line="764"/>
+        <location filename="../limereport/lrreportengine.cpp" line="813"/>
         <source>Designer not found!</source>
         <translation>Designer introuvable!</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportengine.cpp" line="1059"/>
+        <location filename="../limereport/lrreportengine.cpp" line="1101"/>
         <source>Language %1 already exists</source>
         <translation>La langue %1 existe déja</translation>
     </message>
@@ -3510,7 +3525,7 @@ Cet aperçu n&apos;est plus valide.</translation>
 <context>
     <name>LimeReport::ReportFooter</name>
     <message>
-        <location filename="../limereport/bands/lrreportfooter.cpp" line="52"/>
+        <location filename="../limereport/bands/lrreportfooter.cpp" line="53"/>
         <source>Report Footer</source>
         <translation>Pied de rapport</translation>
     </message>
@@ -3518,7 +3533,7 @@ Cet aperçu n&apos;est plus valide.</translation>
 <context>
     <name>LimeReport::ReportHeader</name>
     <message>
-        <location filename="../limereport/bands/lrreportheader.cpp" line="50"/>
+        <location filename="../limereport/bands/lrreportheader.cpp" line="52"/>
         <source>Report Header</source>
         <translation>En-tête du rapport</translation>
     </message>
@@ -3526,26 +3541,26 @@ Cet aperçu n&apos;est plus valide.</translation>
 <context>
     <name>LimeReport::ReportRender</name>
     <message>
-        <location filename="../limereport/lrreportrender.cpp" line="175"/>
-        <location filename="../limereport/lrreportrender.cpp" line="188"/>
-        <location filename="../limereport/lrreportrender.cpp" line="265"/>
+        <location filename="../limereport/lrreportrender.cpp" line="192"/>
+        <location filename="../limereport/lrreportrender.cpp" line="206"/>
+        <location filename="../limereport/lrreportrender.cpp" line="289"/>
         <source>Error</source>
         <translation>Erreur</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportrender.cpp" line="302"/>
+        <location filename="../limereport/lrreportrender.cpp" line="324"/>
         <source>page index out of range</source>
         <translation>Indice de la page dépassé</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportrender.cpp" line="430"/>
-        <location filename="../limereport/lrreportrender.cpp" line="467"/>
+        <location filename="../limereport/lrreportrender.cpp" line="460"/>
+        <location filename="../limereport/lrreportrender.cpp" line="507"/>
         <source>Databand &quot;%1&quot; not found</source>
         <translation>Bande de données &quot;%1 introuvable</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportrender.cpp" line="438"/>
-        <location filename="../limereport/lrreportrender.cpp" line="474"/>
+        <location filename="../limereport/lrreportrender.cpp" line="469"/>
+        <location filename="../limereport/lrreportrender.cpp" line="515"/>
         <source>Wrong using function %1</source>
         <translation>Utilisation incorrecte de la fonction &quot;%1&quot;</translation>
     </message>
@@ -3595,7 +3610,7 @@ Cet aperçu n&apos;est plus valide.</translation>
     </message>
     <message>
         <location filename="../limereport/databrowser/lrsqleditdialog.ui" line="601"/>
-        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="349"/>
+        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="392"/>
         <source>Preview</source>
         <translation>Aperçu</translation>
     </message>
@@ -3627,7 +3642,7 @@ Cet aperçu n&apos;est plus valide.</translation>
     </message>
     <message>
         <location filename="../limereport/databrowser/lrsqleditdialog.ui" line="764"/>
-        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="272"/>
+        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="309"/>
         <source>CSV</source>
         <translation></translation>
     </message>
@@ -3657,48 +3672,48 @@ Cet aperçu n&apos;est plus valide.</translation>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="130"/>
+        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="146"/>
         <source>Error</source>
         <translation>Erreur</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="146"/>
+        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="164"/>
         <source>Datasource Name is empty!</source>
         <translation>Nom de source de donnée est vide!</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="148"/>
+        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="166"/>
         <source>SQL is empty!</source>
         <translation>SQL est vide!</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="152"/>
+        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="170"/>
         <source>Datasource with name: &quot;%1&quot; already exists!</source>
         <translation>La source de donnée avec le nom &quot;%1&quot; existe déja!</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="165"/>
+        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="187"/>
         <source>defaultConnection</source>
         <translation>Connexion par défaut</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="225"/>
+        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="253"/>
         <source>Datasource with name %1 already exist</source>
         <translation>La source de donnée avec le nom &quot;%1&quot; existe déja</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="308"/>
-        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="322"/>
+        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="348"/>
+        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="362"/>
         <source>Attention</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="308"/>
+        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="348"/>
         <source>Connection is not specified</source>
         <translation>La connexion n&apos;est pas spécifiée</translation>
     </message>
     <message>
-        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="317"/>
+        <location filename="../limereport/databrowser/lrsqleditdialog.cpp" line="357"/>
         <source>Refresh</source>
         <translation>Actualiser</translation>
     </message>
@@ -3706,24 +3721,24 @@ Cet aperçu n&apos;est plus valide.</translation>
 <context>
     <name>LimeReport::SVGItem</name>
     <message>
-        <location filename="../limereport/items/lrsvgitem.cpp" line="34"/>
+        <location filename="../limereport/items/lrsvgitem.cpp" line="36"/>
         <source>SVG Image</source>
         <translation>Image SVG</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrsvgitem.cpp" line="58"/>
+        <location filename="../limereport/items/lrsvgitem.cpp" line="51"/>
         <source>SVG (*.svg)</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrsvgitem.cpp" line="63"/>
-        <location filename="../limereport/items/lrsvgitem.cpp" line="78"/>
+        <location filename="../limereport/items/lrsvgitem.cpp" line="55"/>
+        <location filename="../limereport/items/lrsvgitem.cpp" line="70"/>
         <source>Edit</source>
         <translation>Edition</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrsvgitem.cpp" line="68"/>
-        <location filename="../limereport/items/lrsvgitem.cpp" line="75"/>
+        <location filename="../limereport/items/lrsvgitem.cpp" line="60"/>
+        <location filename="../limereport/items/lrsvgitem.cpp" line="67"/>
         <source>Watermark</source>
         <translation>Filigrane</translation>
     </message>
@@ -3763,29 +3778,29 @@ Cet aperçu n&apos;est plus valide.</translation>
         <translation>Nom</translation>
     </message>
     <message>
-        <location filename="../limereport/scriptbrowser/lrscriptbrowser.cpp" line="76"/>
+        <location filename="../limereport/scriptbrowser/lrscriptbrowser.cpp" line="72"/>
         <source>NO CATEGORY</source>
         <translation>AUCUNE CATEGORIE</translation>
     </message>
     <message>
-        <location filename="../limereport/scriptbrowser/lrscriptbrowser.cpp" line="173"/>
-        <location filename="../limereport/scriptbrowser/lrscriptbrowser.cpp" line="177"/>
-        <location filename="../limereport/scriptbrowser/lrscriptbrowser.cpp" line="179"/>
+        <location filename="../limereport/scriptbrowser/lrscriptbrowser.cpp" line="171"/>
+        <location filename="../limereport/scriptbrowser/lrscriptbrowser.cpp" line="178"/>
+        <location filename="../limereport/scriptbrowser/lrscriptbrowser.cpp" line="182"/>
         <source>Error</source>
         <translation>Erreur</translation>
     </message>
     <message>
-        <location filename="../limereport/scriptbrowser/lrscriptbrowser.cpp" line="173"/>
+        <location filename="../limereport/scriptbrowser/lrscriptbrowser.cpp" line="172"/>
         <source>Dialog with name: %1 already exists</source>
         <translation>Le dialogue avec le nom &quot;%1&quot; existe déja</translation>
     </message>
     <message>
-        <location filename="../limereport/scriptbrowser/lrscriptbrowser.cpp" line="177"/>
+        <location filename="../limereport/scriptbrowser/lrscriptbrowser.cpp" line="179"/>
         <source>ui file must cointain QDialog instead QWidget or QMainWindow</source>
         <translation>Le fichier ui doit contenir un QDialog au lieu de QWidget ou QMainWindow</translation>
     </message>
     <message>
-        <location filename="../limereport/scriptbrowser/lrscriptbrowser.cpp" line="179"/>
+        <location filename="../limereport/scriptbrowser/lrscriptbrowser.cpp" line="182"/>
         <source>wrong file format</source>
         <translation>Format de fichier incorrect</translation>
     </message>
@@ -3811,13 +3826,13 @@ Cet aperçu n&apos;est plus valide.</translation>
 <context>
     <name>LimeReport::ScriptEngineContext</name>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1383"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1390"/>
         <source>Dialog with name: %1 can`t be created</source>
         <translation>Le dialogue avec le nom &quot;%1&quot; ne peut pas être crée</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1675"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1683"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1676"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1682"/>
         <source>Error</source>
         <translation>Erreur</translation>
     </message>
@@ -3825,194 +3840,194 @@ Cet aperçu n&apos;est plus valide.</translation>
 <context>
     <name>LimeReport::ScriptEngineManager</name>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="338"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="345"/>
         <source>GROUP FUNCTIONS</source>
         <translation>Fonctions de groupe</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="773"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="794"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="810"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="826"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="843"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="893"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="910"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="927"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="798"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="817"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="834"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="850"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="867"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="916"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="933"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="952"/>
         <source>Value</source>
         <translation>Valeur</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="339"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="758"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="346"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="783"/>
         <source>BandName</source>
         <translation>Nom de la bande</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="267"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="275"/>
         <source>Function manager with name &quot;%1&quot; already exists!</source>
         <translation>la fonction avec le nom \&quot;%1\&quot; existe déja!</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="339"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="991"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1083"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1098"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1113"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="346"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1011"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1097"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1112"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1127"/>
         <source>FieldName</source>
         <translation>Nom du champ</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="390"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="438"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="398"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="448"/>
         <source>Variable %1 not found</source>
         <translation>Variable &quot;%1&quot; introuvable</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="493"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="560"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="507"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="577"/>
         <source>Field %1 not found in %2!</source>
         <translation>Champ &quot;%1 introuvable dans %2!</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="756"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="781"/>
         <source>SYSTEM</source>
         <translation>Système</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="771"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="891"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="908"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="796"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="914"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="931"/>
         <source>NUMBER</source>
         <translation>Nombre</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="773"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="794"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="810"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="826"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="843"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="798"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="817"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="834"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="850"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="867"/>
         <source>Format</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="774"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="799"/>
         <source>Precision</source>
         <translation>Précision</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="775"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="794"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="826"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="893"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="799"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="818"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="851"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="916"/>
         <source>Locale</source>
         <translation>Local</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="792"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="808"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="824"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="841"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="858"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="875"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="815"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="832"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="848"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="865"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="882"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="898"/>
         <source>DATE&amp;TIME</source>
         <translation>Date&amp;Heure</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="910"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="933"/>
         <source>CurrencySymbol</source>
         <translation>Symbolde de la monnaie</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="925"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="940"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="955"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="970"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="989"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1006"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1021"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1036"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1051"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1066"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="950"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="964"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="978"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="992"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1009"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1024"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1038"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1052"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1067"/>
         <location filename="../limereport/lrscriptenginemanager.cpp" line="1081"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1096"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1111"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1095"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1110"/>
         <location filename="../limereport/lrscriptenginemanager.cpp" line="1125"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1140"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1139"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1155"/>
         <source>GENERAL</source>
         <translation>General</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="927"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="942"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="957"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="952"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="966"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="980"/>
         <source>Name</source>
         <translation>Nom</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="972"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="994"/>
         <source>Datasource</source>
         <translation>Source de donnée</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="973"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="994"/>
         <source>ValueField</source>
         <translation>Valeur</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="974"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="995"/>
         <source>KeyField</source>
         <translation>Clé</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="975"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="995"/>
         <source>KeyFieldValue</source>
         <translation>Valeur de la clé</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="992"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1083"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1098"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1011"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1097"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1112"/>
         <source>RowIndex</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1008"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1023"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1038"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1026"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1040"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1054"/>
         <source>Unique identifier</source>
         <translation>Identifiant unique</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1008"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1038"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1026"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1054"/>
         <source>Content</source>
         <translation>Contenu</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1038"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1055"/>
         <source>Indent</source>
         <translation>Indenter</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1068"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1127"/>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1142"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1083"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1141"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1157"/>
         <source>datasourceName</source>
         <translation>Nom de source de donnée</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1084"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1098"/>
         <source>RoleIndex</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1099"/>
         <location filename="../limereport/lrscriptenginemanager.cpp" line="1113"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1127"/>
         <source>RoleName</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1128"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1142"/>
         <source>columnIndex</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4098,7 +4113,7 @@ Cet aperçu n&apos;est plus valide.</translation>
 <context>
     <name>LimeReport::SubDetailBand</name>
     <message>
-        <location filename="../limereport/bands/lrsubdetailband.cpp" line="81"/>
+        <location filename="../limereport/bands/lrsubdetailband.cpp" line="82"/>
         <source>SubDetail</source>
         <translation>Sous-détails</translation>
     </message>
@@ -4106,7 +4121,7 @@ Cet aperçu n&apos;est plus valide.</translation>
 <context>
     <name>LimeReport::SubDetailHeaderBand</name>
     <message>
-        <location filename="../limereport/bands/lrsubdetailband.cpp" line="111"/>
+        <location filename="../limereport/bands/lrsubdetailband.cpp" line="109"/>
         <source>SubDetailHeader</source>
         <translation>En-tête de sous-détails</translation>
     </message>
@@ -4114,7 +4129,7 @@ Cet aperçu n&apos;est plus valide.</translation>
 <context>
     <name>LimeReport::SvgEditor</name>
     <message>
-        <location filename="../limereport/objectinspector/editors/lrsvgeditor.cpp" line="32"/>
+        <location filename="../limereport/objectinspector/editors/lrsvgeditor.cpp" line="31"/>
         <source>Select image file</source>
         <translation>Sélectionner une image</translation>
     </message>
@@ -4130,33 +4145,33 @@ Cet aperçu n&apos;est plus valide.</translation>
 <context>
     <name>LimeReport::TextAlignmentEditorWidget</name>
     <message>
-        <location filename="../limereport/items/editors/lrtextalignmenteditorwidget.cpp" line="50"/>
+        <location filename="../limereport/items/editors/lrtextalignmenteditorwidget.cpp" line="52"/>
         <source>Text align left</source>
         <translation>Aligner le texte à gauche</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lrtextalignmenteditorwidget.cpp" line="56"/>
-        <location filename="../limereport/items/editors/lrtextalignmenteditorwidget.cpp" line="82"/>
+        <location filename="../limereport/items/editors/lrtextalignmenteditorwidget.cpp" line="58"/>
+        <location filename="../limereport/items/editors/lrtextalignmenteditorwidget.cpp" line="84"/>
         <source>Text align center</source>
         <translation>Aligner le texte au milieu</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lrtextalignmenteditorwidget.cpp" line="62"/>
+        <location filename="../limereport/items/editors/lrtextalignmenteditorwidget.cpp" line="64"/>
         <source>Text align right</source>
         <translation>Aligner le texte à droite</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lrtextalignmenteditorwidget.cpp" line="68"/>
+        <location filename="../limereport/items/editors/lrtextalignmenteditorwidget.cpp" line="70"/>
         <source>Text align justify</source>
         <translation>Justifier le texte</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lrtextalignmenteditorwidget.cpp" line="76"/>
+        <location filename="../limereport/items/editors/lrtextalignmenteditorwidget.cpp" line="78"/>
         <source>Text align top</source>
         <translation>Aligner le texte en haut</translation>
     </message>
     <message>
-        <location filename="../limereport/items/editors/lrtextalignmenteditorwidget.cpp" line="88"/>
+        <location filename="../limereport/items/editors/lrtextalignmenteditorwidget.cpp" line="90"/>
         <source>Text align bottom</source>
         <translation>Aligner le texte en bas</translation>
     </message>
@@ -4164,66 +4179,66 @@ Cet aperçu n&apos;est plus valide.</translation>
 <context>
     <name>LimeReport::TextItem</name>
     <message>
-        <location filename="../limereport/items/lrtextitem.cpp" line="82"/>
-        <location filename="../limereport/items/lrtextitem.cpp" line="120"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="95"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="132"/>
         <source>Edit</source>
         <translation>Edition</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrtextitem.cpp" line="88"/>
-        <location filename="../limereport/items/lrtextitem.cpp" line="124"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="101"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="136"/>
         <source>Auto height</source>
         <translation>Hauteur automatique</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrtextitem.cpp" line="92"/>
-        <location filename="../limereport/items/lrtextitem.cpp" line="127"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="105"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="139"/>
         <source>Allow HTML</source>
         <translation>Interpréter HTML</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrtextitem.cpp" line="96"/>
-        <location filename="../limereport/items/lrtextitem.cpp" line="130"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="109"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="142"/>
         <source>Allow HTML in fields</source>
         <translation>Interpréter HTML dans les champs</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrtextitem.cpp" line="100"/>
-        <location filename="../limereport/items/lrtextitem.cpp" line="133"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="113"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="145"/>
         <source>Stretch to max height</source>
         <translation>Etirer à la hauteur maximale</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrtextitem.cpp" line="104"/>
-        <location filename="../limereport/items/lrtextitem.cpp" line="137"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="117"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="149"/>
         <source>Transparent</source>
         <translation>Transparent</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrtextitem.cpp" line="108"/>
-        <location filename="../limereport/items/lrtextitem.cpp" line="144"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="121"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="156"/>
         <source>Watermark</source>
         <translation>Filigrane</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrtextitem.cpp" line="112"/>
-        <location filename="../limereport/items/lrtextitem.cpp" line="148"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="125"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="160"/>
         <source>Hide if empty</source>
         <translation>Masquer si vide</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrtextitem.cpp" line="674"/>
-        <location filename="../limereport/items/lrtextitem.cpp" line="684"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="655"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="662"/>
         <source>Error</source>
         <translation>Erreur</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrtextitem.cpp" line="675"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="656"/>
         <source>TextItem &quot; %1 &quot; already has folower &quot; %2 &quot; </source>
         <translation>L&apos;élément texte &quot; %1 &quot; a toujours un copain &quot; %2 &quot; </translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrtextitem.cpp" line="685"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="663"/>
         <source>TextItem &quot; %1 &quot; not found!</source>
         <translation>Elément &quot;%1&quot; introuvable!</translation>
     </message>
@@ -4300,17 +4315,17 @@ Cet aperçu n&apos;est plus valide.</translation>
         <translation>Vérifié</translation>
     </message>
     <message>
-        <location filename="../limereport/translationeditor/translationeditor.cpp" line="29"/>
+        <location filename="../limereport/translationeditor/translationeditor.cpp" line="34"/>
         <source>Report Item</source>
         <translation>Element du rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/translationeditor/translationeditor.cpp" line="30"/>
+        <location filename="../limereport/translationeditor/translationeditor.cpp" line="35"/>
         <source>Property</source>
         <translation>Propriété</translation>
     </message>
     <message>
-        <location filename="../limereport/translationeditor/translationeditor.cpp" line="31"/>
+        <location filename="../limereport/translationeditor/translationeditor.cpp" line="36"/>
         <source>Source text</source>
         <translation>Texte source</translation>
     </message>
@@ -4319,9 +4334,9 @@ Cet aperçu n&apos;est plus valide.</translation>
     <name>LimeReport::VariablesHolder</name>
     <message>
         <location filename="../limereport/lrvariablesholder.cpp" line="66"/>
-        <location filename="../limereport/lrvariablesholder.cpp" line="81"/>
-        <location filename="../limereport/lrvariablesholder.cpp" line="100"/>
-        <location filename="../limereport/lrvariablesholder.cpp" line="182"/>
+        <location filename="../limereport/lrvariablesholder.cpp" line="83"/>
+        <location filename="../limereport/lrvariablesholder.cpp" line="102"/>
+        <location filename="../limereport/lrvariablesholder.cpp" line="175"/>
         <source>variable with name </source>
         <translation>La variable avec le nom </translation>
     </message>
@@ -4331,9 +4346,9 @@ Cet aperçu n&apos;est plus valide.</translation>
         <translation> existe déja!</translation>
     </message>
     <message>
-        <location filename="../limereport/lrvariablesholder.cpp" line="81"/>
-        <location filename="../limereport/lrvariablesholder.cpp" line="100"/>
-        <location filename="../limereport/lrvariablesholder.cpp" line="182"/>
+        <location filename="../limereport/lrvariablesholder.cpp" line="83"/>
+        <location filename="../limereport/lrvariablesholder.cpp" line="102"/>
+        <location filename="../limereport/lrvariablesholder.cpp" line="175"/>
         <source> does not exists!</source>
         <translation> n&apos;existe pas!</translation>
     </message>
@@ -4341,58 +4356,58 @@ Cet aperçu n&apos;est plus valide.</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="52"/>
-        <location filename="../limereport/lrbandsmanager.cpp" line="51"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="182"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="55"/>
+        <location filename="../limereport/lrbandsmanager.cpp" line="50"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="185"/>
         <source>Data</source>
         <translation>Données</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="57"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="187"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="59"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="189"/>
         <source>DataHeader</source>
         <translation>En-tête de données</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrdataband.cpp" line="62"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="192"/>
+        <location filename="../limereport/bands/lrdataband.cpp" line="64"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="193"/>
         <source>DataFooter</source>
         <translation>Pied de données</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrgroupbands.cpp" line="45"/>
+        <location filename="../limereport/bands/lrgroupbands.cpp" line="48"/>
         <location filename="../limereport/lrfactoryinitializer.cpp" line="197"/>
         <source>GroupHeader</source>
         <translation>En-tête de groupe</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrgroupbands.cpp" line="55"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="202"/>
+        <location filename="../limereport/bands/lrgroupbands.cpp" line="59"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="201"/>
         <source>GroupFooter</source>
         <translation>Pied de groupe</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrpagefooter.cpp" line="44"/>
+        <location filename="../limereport/bands/lrpagefooter.cpp" line="45"/>
         <location filename="../limereport/lrbandsmanager.cpp" line="50"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="207"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="205"/>
         <source>Page Footer</source>
         <translation>Pied de page</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrpageheader.cpp" line="47"/>
+        <location filename="../limereport/bands/lrpageheader.cpp" line="48"/>
         <location filename="../limereport/lrbandsmanager.cpp" line="49"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="212"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="209"/>
         <source>Page Header</source>
         <translation>En-tête de page</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrreportfooter.cpp" line="43"/>
+        <location filename="../limereport/bands/lrreportfooter.cpp" line="44"/>
         <location filename="../limereport/lrbandsmanager.cpp" line="50"/>
         <source>Report Footer</source>
         <translation>Pied de rapport</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrreportheader.cpp" line="42"/>
+        <location filename="../limereport/bands/lrreportheader.cpp" line="43"/>
         <location filename="../limereport/lrbandsmanager.cpp" line="49"/>
         <source>Report Header</source>
         <translation>En-tête du rapport</translation>
@@ -4400,322 +4415,322 @@ Cet aperçu n&apos;est plus valide.</translation>
     <message>
         <location filename="../limereport/bands/lrsubdetailband.cpp" line="48"/>
         <location filename="../limereport/lrbandsmanager.cpp" line="51"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="217"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="212"/>
         <source>SubDetail</source>
         <translation>Sous-détails</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrsubdetailband.cpp" line="58"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="223"/>
+        <location filename="../limereport/bands/lrsubdetailband.cpp" line="59"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="217"/>
         <source>SubDetailHeader</source>
         <translation>En-tête de sous-détails</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrsubdetailband.cpp" line="68"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="228"/>
+        <location filename="../limereport/bands/lrsubdetailband.cpp" line="70"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="221"/>
         <source>SubDetailFooter</source>
         <translation>Pied de sous-détails</translation>
     </message>
     <message>
-        <location filename="../limereport/bands/lrtearoffband.cpp" line="13"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="233"/>
+        <location filename="../limereport/bands/lrtearoffband.cpp" line="14"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="225"/>
         <source>Tear-off Band</source>
         <translation>Bande détachable</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lralignpropitem.cpp" line="44"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="415"/>
+        <location filename="../limereport/items/lralignpropitem.cpp" line="48"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="456"/>
         <source>alignment</source>
         <translation>Alignement</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrbarcodeitem.cpp" line="42"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="152"/>
+        <location filename="../limereport/items/lrbarcodeitem.cpp" line="45"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="165"/>
         <source>Barcode Item</source>
         <translation>Elément de code barre</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrhorizontallayout.cpp" line="50"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="159"/>
+        <location filename="../limereport/items/lrhorizontallayout.cpp" line="49"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="170"/>
         <source>HLayout</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrimageitem.cpp" line="45"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="163"/>
+        <location filename="../limereport/items/lrimageitem.cpp" line="47"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="173"/>
         <source>Image Item</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrshapeitem.cpp" line="43"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="175"/>
+        <location filename="../limereport/items/lrshapeitem.cpp" line="46"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="181"/>
         <source>Shape Item</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrsubitemparentpropitem.cpp" line="45"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="418"/>
+        <location filename="../limereport/items/lrsubitemparentpropitem.cpp" line="49"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="460"/>
         <source>itemLocation</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrtextitem.cpp" line="53"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="146"/>
+        <location filename="../limereport/items/lrtextitem.cpp" line="57"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="162"/>
         <source>Text Item</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatadesignintf.cpp" line="76"/>
-        <location filename="../limereport/lrdatadesignintf.cpp" line="123"/>
+        <location filename="../limereport/lrdatadesignintf.cpp" line="80"/>
+        <location filename="../limereport/lrdatadesignintf.cpp" line="125"/>
         <source>Invalid connection! %1</source>
         <translation>Connexion invalidé %1</translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatadesignintf.cpp" line="450"/>
+        <location filename="../limereport/lrdatadesignintf.cpp" line="475"/>
         <source>Master datasource &quot;%1&quot; not found!</source>
         <translation>Source de donnée principale &quot;%1&quot; introuvable!</translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatadesignintf.cpp" line="533"/>
+        <location filename="../limereport/lrdatadesignintf.cpp" line="569"/>
         <source>Master datasouce &quot;%1&quot; not found!</source>
         <translation>Source de donnée principale &quot;%1&quot; introuvable!</translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatadesignintf.cpp" line="534"/>
+        <location filename="../limereport/lrdatadesignintf.cpp" line="571"/>
         <source>Child</source>
         <translation>Enfant</translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatadesignintf.cpp" line="534"/>
+        <location filename="../limereport/lrdatadesignintf.cpp" line="572"/>
         <source> and child </source>
         <translation> est enfant </translation>
     </message>
     <message>
-        <location filename="../limereport/lrdatadesignintf.cpp" line="535"/>
+        <location filename="../limereport/lrdatadesignintf.cpp" line="573"/>
         <source>datasouce &quot;%1&quot; not found!</source>
         <translation>Source de donnée &quot;%1&quot; introuvable!</translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="350"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrboolpropitem.cpp" line="45"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="403"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrboolpropitem.cpp" line="50"/>
         <source>bool</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="353"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrcolorpropitem.cpp" line="42"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="405"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrcolorpropitem.cpp" line="50"/>
         <source>QColor</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="356"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrcontentpropitem.cpp" line="13"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="407"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrcontentpropitem.cpp" line="21"/>
         <source>content</source>
         <translation>Contenu</translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="359"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="362"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="368"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="49"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="53"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="61"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="65"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="73"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="411"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="413"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="419"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="62"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="66"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="76"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="81"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="91"/>
         <source>datasource</source>
         <translation>Source de donnée</translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="365"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="371"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="383"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="57"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="69"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="77"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrgroupfieldpropitem.cpp" line="40"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="416"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="422"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="432"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="71"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="86"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrdatasourcepropitem.cpp" line="96"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrgroupfieldpropitem.cpp" line="49"/>
         <source>field</source>
         <translation>Champ</translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="374"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="42"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="425"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrenumpropitem.cpp" line="46"/>
         <source>enum</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="377"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrflagspropitem.cpp" line="49"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="427"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrflagspropitem.cpp" line="55"/>
         <source>flags</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="380"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrfontpropitem.cpp" line="44"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="429"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrfontpropitem.cpp" line="50"/>
         <source>QFont</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="386"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrimagepropitem.cpp" line="39"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="434"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrimagepropitem.cpp" line="46"/>
         <source>QImage</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="390"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrimagepropitem.cpp" line="51"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrsvgpropitem.cpp" line="10"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrsvgpropitem.cpp" line="22"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="437"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrimagepropitem.cpp" line="58"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrsvgpropitem.cpp" line="16"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrsvgpropitem.cpp" line="26"/>
         <source>image</source>
         <translation>Image</translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="394"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrintpropitem.cpp" line="41"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="441"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrintpropitem.cpp" line="47"/>
         <source>int</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="397"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="400"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrqrealpropitem.cpp" line="42"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrqrealpropitem.cpp" line="43"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="443"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="445"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrqrealpropitem.cpp" line="48"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrqrealpropitem.cpp" line="51"/>
         <source>qreal</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="403"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="53"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="447"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="63"/>
         <source>QRect</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="406"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="54"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="449"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="66"/>
         <source>QRectF</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="409"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="55"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="451"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="69"/>
         <source>geometry</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="412"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrstringpropitem.cpp" line="44"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="454"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrstringpropitem.cpp" line="51"/>
         <source>QString</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrpagedesignintf.cpp" line="1697"/>
-        <location filename="../limereport/lrpagedesignintf.cpp" line="1739"/>
+        <location filename="../limereport/lrpagedesignintf.cpp" line="1724"/>
+        <location filename="../limereport/lrpagedesignintf.cpp" line="1768"/>
         <source>Attention!</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/lrpagedesignintf.cpp" line="1697"/>
-        <location filename="../limereport/lrpagedesignintf.cpp" line="1739"/>
+        <location filename="../limereport/lrpagedesignintf.cpp" line="1725"/>
+        <location filename="../limereport/lrpagedesignintf.cpp" line="1769"/>
         <source>Selected elements have different parent containers</source>
         <translation>Les éléments sélectionnés ont un parent différent</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwindow.cpp" line="1651"/>
+        <location filename="../limereport/lrreportdesignwindow.cpp" line="1644"/>
         <source>Object with name %1 already exists!</source>
         <translation>L&apos;objet avec le nom &quot;%1&quot; existe déja!</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1786"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1752"/>
         <source>Function %1 not found or have wrong arguments</source>
         <translation>La fonction %1 est introuvable ou contient des paramètres incorrects</translation>
     </message>
     <message>
-        <location filename="../limereport/lrscriptenginemanager.cpp" line="1789"/>
+        <location filename="../limereport/lrscriptenginemanager.cpp" line="1755"/>
         <source>Datasource manager not found</source>
         <translation>Gestionnaire de source de donnée introuvable</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrmarginpropitem.cpp" line="14"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrmarginpropitem.cpp" line="18"/>
         <location filename="../limereport/objectinspector/propertyItems/lrmarginpropitem.cpp" line="22"/>
         <location filename="../limereport/objectinspector/propertyItems/lrmarginpropitem.cpp" line="26"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrmarginpropitem.cpp" line="30"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrmarginpropitem.cpp" line="34"/>
         <source>margin</source>
         <translation>Marge</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrmarginpropitem.cpp" line="40"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrmarginpropitem.cpp" line="98"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="206"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="284"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrmarginpropitem.cpp" line="45"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrmarginpropitem.cpp" line="107"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="269"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="349"/>
         <source>mm</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrmarginpropitem.cpp" line="43"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrmarginpropitem.cpp" line="100"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="208"/>
-        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="286"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrmarginpropitem.cpp" line="50"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrmarginpropitem.cpp" line="109"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="271"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrrectproptem.cpp" line="351"/>
         <source>&apos;&apos;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/serializators/lrxmlreader.cpp" line="264"/>
+        <location filename="../limereport/serializators/lrxmlreader.cpp" line="256"/>
         <source>Wrong file format</source>
         <translation>Format de fichier incorrect</translation>
     </message>
     <message>
-        <location filename="../limereport/serializators/lrxmlreader.cpp" line="267"/>
+        <location filename="../limereport/serializators/lrxmlreader.cpp" line="260"/>
         <source>File %1 not opened</source>
         <translation>Fichier &quot;%1&quot; n&apos;est pas ouvert</translation>
     </message>
     <message>
-        <location filename="../limereport/serializators/lrxmlreader.cpp" line="276"/>
+        <location filename="../limereport/serializators/lrxmlreader.cpp" line="272"/>
         <source>Content string is empty</source>
         <translation>Contenu vide</translation>
     </message>
     <message>
-        <location filename="../limereport/serializators/lrxmlreader.cpp" line="284"/>
+        <location filename="../limereport/serializators/lrxmlreader.cpp" line="283"/>
         <source>Content is empty</source>
         <translation>Contenu vide</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrchartitem.cpp" line="27"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="178"/>
+        <location filename="../limereport/items/lrchartitem.cpp" line="28"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="183"/>
         <source>Chart Item</source>
         <translation>Elément du graphe</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrchartitem.cpp" line="653"/>
+        <location filename="../limereport/items/lrchartitem.cpp" line="554"/>
         <source>First</source>
         <translation>Prémier</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrchartitem.cpp" line="653"/>
+        <location filename="../limereport/items/lrchartitem.cpp" line="554"/>
         <source>Second</source>
         <translation>Second</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrchartitem.cpp" line="653"/>
+        <location filename="../limereport/items/lrchartitem.cpp" line="554"/>
         <source>Thrid</source>
         <translation>Troisième</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrverticallayout.cpp" line="16"/>
+        <location filename="../limereport/items/lrverticallayout.cpp" line="15"/>
         <source>VLayout</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/exporters/lrpdfexporter.cpp" line="13"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="497"/>
+        <location filename="../limereport/exporters/lrpdfexporter.cpp" line="16"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="553"/>
         <source>Export to PDF</source>
         <translation>Exporter au format PDF</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwidget.cpp" line="113"/>
+        <location filename="../limereport/lrreportdesignwidget.cpp" line="124"/>
         <source>Dark</source>
         <translation>Sombre</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwidget.cpp" line="114"/>
+        <location filename="../limereport/lrreportdesignwidget.cpp" line="125"/>
         <source>Light</source>
         <translation>Clair</translation>
     </message>
@@ -4725,56 +4740,56 @@ Cet aperçu n&apos;est plus valide.</translation>
         <translation>par défaut</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwidget.cpp" line="816"/>
-        <location filename="../limereport/lrreportdesignwidget.cpp" line="819"/>
-        <location filename="../limereport/lrreportdesignwidget.cpp" line="826"/>
+        <location filename="../limereport/lrreportdesignwidget.cpp" line="817"/>
+        <location filename="../limereport/lrreportdesignwidget.cpp" line="820"/>
+        <location filename="../limereport/lrreportdesignwidget.cpp" line="827"/>
         <source>Millimeters</source>
         <translation>Millimètres</translation>
     </message>
     <message>
-        <location filename="../limereport/lrreportdesignwidget.cpp" line="816"/>
-        <location filename="../limereport/lrreportdesignwidget.cpp" line="820"/>
+        <location filename="../limereport/lrreportdesignwidget.cpp" line="817"/>
+        <location filename="../limereport/lrreportdesignwidget.cpp" line="821"/>
         <source>Inches</source>
         <translation>Pouces</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrsvgitem.cpp" line="13"/>
-        <location filename="../limereport/lrfactoryinitializer.cpp" line="169"/>
+        <location filename="../limereport/items/lrsvgitem.cpp" line="16"/>
+        <location filename="../limereport/lrfactoryinitializer.cpp" line="177"/>
         <source>SVG Item</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrseriespropitem.cpp" line="15"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrseriespropitem.cpp" line="21"/>
         <source>series</source>
         <translation>Séries</translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lrseriespropitem.cpp" line="27"/>
+        <location filename="../limereport/objectinspector/propertyItems/lrseriespropitem.cpp" line="32"/>
         <source>Series</source>
         <translation>Séries</translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrchartaxiseditor.cpp" line="59"/>
+        <location filename="../limereport/items/lrchartaxiseditor.cpp" line="64"/>
         <source>X Axis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/items/lrchartaxiseditor.cpp" line="59"/>
+        <location filename="../limereport/items/lrchartaxiseditor.cpp" line="64"/>
         <source>Y Axis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lraxispropitem.cpp" line="21"/>
+        <location filename="../limereport/objectinspector/propertyItems/lraxispropitem.cpp" line="31"/>
         <source>X axis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lraxispropitem.cpp" line="22"/>
+        <location filename="../limereport/objectinspector/propertyItems/lraxispropitem.cpp" line="35"/>
         <source>Y axis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../limereport/objectinspector/propertyItems/lraxispropitem.cpp" line="34"/>
+        <location filename="../limereport/objectinspector/propertyItems/lraxispropitem.cpp" line="46"/>
         <source>Axis</source>
         <translation type="unfinished"></translation>
     </message>

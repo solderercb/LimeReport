@@ -202,7 +202,7 @@ public:
     void setReportName(const QString& name);
     QString reportName();
     PreviewReportWidget* createPreviewWidget(QWidget* parent = 0);
-    PreviewReportWidget *createPreviewWidget(bool, QWidget *parent = 0);
+    PreviewReportWidget* createPreviewWidget(bool, QWidget *parent = 0);
     void setPreviewWindowTitle(const QString& title);
     void setPreviewWindowIcon(const QIcon& icon);
     void setPreviewPageBackgroundColor(QColor color);

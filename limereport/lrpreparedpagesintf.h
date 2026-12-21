@@ -1,6 +1,8 @@
 #ifndef LRPREPAREDPAGESINTF_H
 #define LRPREPAREDPAGESINTF_H
 #include "lrglobal.h"
+#include <QPageSize>
+
 namespace LimeReport {
 class LIMEREPORT_EXPORT IPreparedPages {
 public:

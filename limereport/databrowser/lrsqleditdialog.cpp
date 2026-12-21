@@ -31,6 +31,7 @@
 #include "ui_lrsqleditdialog.h"
 
 #include "lrreportengine_p.h"
+#include "threadconnections.h"
 
 #include <QDebug>
 #include <QMessageBox>
@@ -174,7 +175,9 @@ void SQLEditDialog::check()
 
 void SQLEditDialog::initConnections()
 {
-    foreach (QString connectionName, QSqlDatabase::connectionNames()) {
+    ui->cbbConnection->clear();
+
+    foreach (QString connectionName, TdConn::connections()) {
         ui->cbbConnection->addItem(QIcon(":/databrowser/images/plug-connect.png"),
                                    ConnectionDesc::connectionNameForUser(connectionName));
     }

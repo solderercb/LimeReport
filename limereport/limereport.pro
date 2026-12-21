@@ -56,6 +56,32 @@ INCLUDE_FILES += \
 
 include(limereport.pri)
 
+win32:!staticlib {
+    CONFIG += skip_target_version_ext
+
+    QMAKE_TARGET_PRODUCT = "LimeReport"
+    QMAKE_TARGET_DESCRIPTION = "Report generator for Qt Framework"
+    QMAKE_TARGET_COPYRIGHT = "Copyright (C) 2015 by Alexander Arin"
+
+    VERSION = 0.0.0.0
+
+    lrTag = $$section(LR_VERSION, -, 0, 0)
+    lrTag ~= s/^v//
+
+    contains(lrTag, ^[0-9]+[.][0-9]+[.][0-9]+$) {
+        lrBuild = $$section(LR_VERSION, -, 1, 1)
+        !contains(lrBuild, ^[0-9]+$): lrBuild = 0
+
+        VERSION = $${lrTag}.$${lrBuild}
+    }
+
+    contains(lrTag, ^[0-9]+[.][0-9]+[.][0-9]+[.][0-9]+$) {
+        VERSION = $${lrTag}
+    }
+
+    message(LimeReport DLL version: $$VERSION)
+}
+
 DESTDIR = $${DEST_LIBS}
 
 # копирование скомпилированных файлов в папку основного проекта
@@ -76,7 +102,7 @@ DESTDIR = $${DEST_LIBS}
         QMAKE_POST_LINK += $$QMAKE_COPY \"$${TARGET_DIR}\\$${FILE}\" \"$${EXPORT_LIBS}\\include\\\" >nul 2>&1 $$escape_expand(\\n\\t)      # e.g. copy  <filename>    LimeReport\Desktop_Qt_5_15_4_mingw81_64\release\lib\include
     }
     QMAKE_POST_LINK += echo $${LITERAL_HASH}include \"lrreportengine.h\" > \"$${EXPORT_LIBS}\\include\\LimeReport\" $$escape_expand(\\n\\t)
-    QMAKE_POST_LINK += $$QMAKE_COPY \"$${BUILD_DIR}\\lib\" \"$${EXPORT_LIBS}\" $$escape_expand(\\n\\t)
+    QMAKE_POST_LINK += $$QMAKE_COPY \"$${BUILD_DIR}\\lib\" \"$${EXPORT_LIBS}\" >nul 2>&1 $$escape_expand(\\n\\t)
 }
 
 CONFIG(zint) {

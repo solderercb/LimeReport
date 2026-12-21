@@ -90,7 +90,8 @@ modules.xml
 .LSOverride
 
 # Icon must end with two \r
-Icon
+Icon
+
 
 # Thumbnails
 ._*
@@ -254,3 +255,4 @@ $RECYCLE.BIN/
 limereport/version.h
 /build/
 *.app
+include/
